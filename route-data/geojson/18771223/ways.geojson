@@ -274,22 +274,22 @@
           ],
           [
             107.6098104,
-            -6.9139382
+            -6.9139364
           ],
           [
             107.6097898,
-            -6.9139349
+            -6.9139345
           ],
           [
             107.6097692,
             -6.9139315
           ],
           [
-            107.6096401,
-            -6.9139177
+            107.6096861,
+            -6.9139212
           ],
           [
-            107.6091737,
+            107.6091988,
             -6.9138665
           ],
           [
@@ -1431,6 +1431,10 @@
             -6.9114267
           ],
           [
+            107.6105263,
+            -6.9118054
+          ],
+          [
             107.6105236,
             -6.9118509
           ],
@@ -1534,11 +1538,15 @@
       },
       "properties": {
         "id": 317742825,
+        "cycleway:left": "no",
+        "cycleway:right": "lane",
+        "cycleway:right:oneway": "-1",
         "destination": "Naripan;Asia Afrika;Lengkong",
         "foot": "yes",
         "highway": "primary",
         "lanes": "1",
         "oneway": "yes",
+        "oneway:bicycle": "no",
         "surface": "asphalt",
         "turn:lanes": "right"
       }
@@ -3615,11 +3623,15 @@
       "properties": {
         "id": 797845080,
         "avgspeed": "30",
+        "cycleway:left": "no",
+        "cycleway:right": "lane",
+        "cycleway:right:oneway": "-1",
         "destination:lanes": "Sunda;Ahmad Yani;Simpang Lima;Kosambi|Asia Afrika;Alun Alun;Lengkong;Sudirman|Braga",
         "highway": "primary",
         "lanes": "3",
         "name": "Jalan Tamblong",
         "oneway": "yes",
+        "oneway:bicycle": "no",
         "surface": "asphalt",
         "turn:lanes": "left;through|through|right"
       }
@@ -6041,11 +6053,15 @@
       "properties": {
         "id": 1306065410,
         "avgspeed": "30",
+        "cycleway:left": "no",
+        "cycleway:right": "lane",
+        "cycleway:right:oneway": "-1",
         "destination:lanes": "Sunda;Ahmad Yani;Simpang Lima;Kosambi|Asia Afrika;Alun Alun;Lengkong;Sudirman|Braga",
         "highway": "primary",
         "lanes": "1",
         "name": "Jalan Tamblong",
         "oneway": "yes",
+        "oneway:bicycle": "no",
         "surface": "asphalt",
         "turn:lanes": "left;through|through|right"
       }

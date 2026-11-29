@@ -1,4 +1,37 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5963606,
+          -6.9848701
+        ]
+      },
+      "properties": {
+        "id": 710309612,
+        "bus": "yes",
+        "name": "Rancamanyar",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.625989,
+          -6.9914234
+        ]
+      },
+      "properties": {
+        "id": 1912924849,
+        "bus": "yes",
+        "name": "Simpang Jembatan Dayeuhkolot",
+        "public_transport": "stop_position"
+      }
+    }
+  ]
 }

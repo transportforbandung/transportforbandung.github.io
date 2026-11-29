@@ -1,4 +1,21 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.6049689,
+          -6.8635418
+        ]
+      },
+      "properties": {
+        "id": 319706142,
+        "bus": "yes",
+        "name": "RSAU dr. Salamun",
+        "public_transport": "stop_position"
+      }
+    }
+  ]
 }
