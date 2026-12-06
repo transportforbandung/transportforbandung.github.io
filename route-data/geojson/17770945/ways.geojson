@@ -77,35 +77,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.5895751,
-            -6.9456911
-          ],
-          [
-            107.5897088,
-            -6.945521
-          ]
-        ]
-      },
-      "properties": {
-        "id": 4637816,
-        "avgspeed": "30",
-        "highway": "primary",
-        "lanes": "3",
-        "name": "Jalan Kyai Haji Wahid Hasyim",
-        "name:etymology:wikidata": "Q981398",
-        "name:etymology:wikipedia": "id:Abdul Wahid Hasyim",
-        "oneway": "yes",
-        "ref": "106",
-        "reg_ref": "22-00-106-11K",
-        "turn:lanes": "through|through|right"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             107.5899199,
             -6.9452949
           ],
@@ -1105,7 +1076,6 @@
       },
       "properties": {
         "id": 330592464,
-        "access": "destination",
         "avgspeed": "30",
         "highway": "primary",
         "lanes": "4",
@@ -1195,108 +1165,6 @@
         "oneway": "yes",
         "sidewalk:both": "separate",
         "width": "8"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            107.589865,
-            -6.9458161
-          ],
-          [
-            107.5897183,
-            -6.9457513
-          ],
-          [
-            107.5896397,
-            -6.9457186
-          ]
-        ]
-      },
-      "properties": {
-        "id": 331405575,
-        "destination:lanes": "Caringin;Pasir Koja;Holis;Cibeureum|Caringin;Pasir Koja;Holis;Cibeureum|Peta;Panjunan;Astana Anyar",
-        "highway": "trunk",
-        "lanes": "3",
-        "name": "Jalan Soekarno-Hatta",
-        "name:en": "Soekarno Hatta Boulevard",
-        "name:etymology:wikidata": "Q76127;Q29050",
-        "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
-        "oneway": "yes",
-        "ref": "11",
-        "turn:lanes": "through|through|right"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            107.592997,
-            -6.9469193
-          ],
-          [
-            107.5924922,
-            -6.9467783
-          ],
-          [
-            107.5921516,
-            -6.9466864
-          ],
-          [
-            107.5920068,
-            -6.9466455
-          ],
-          [
-            107.5918917,
-            -6.946617
-          ],
-          [
-            107.5916708,
-            -6.9465388
-          ],
-          [
-            107.5913956,
-            -6.9464414
-          ],
-          [
-            107.5913385,
-            -6.9464212
-          ],
-          [
-            107.5911782,
-            -6.9463589
-          ],
-          [
-            107.5909136,
-            -6.9462527
-          ],
-          [
-            107.5906079,
-            -6.9461252
-          ],
-          [
-            107.5904505,
-            -6.9460588
-          ]
-        ]
-      },
-      "properties": {
-        "id": 331405577,
-        "destination:lanes": "||Terminal Leuwipanjang;Peta;Astana Anyar",
-        "highway": "trunk",
-        "lanes": "3",
-        "name": "Jalan Soekarno-Hatta",
-        "name:en": "Soekarno Hatta Boulevard",
-        "name:etymology:wikidata": "Q76127;Q29050",
-        "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
-        "oneway": "yes",
-        "ref": "11",
-        "turn:lanes": "slight_left;through|through|right;reverse"
       }
     },
     {
@@ -2739,43 +2607,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.5904505,
-            -6.9460588
-          ],
-          [
-            107.5903535,
-            -6.9460161
-          ],
-          [
-            107.5901033,
-            -6.9459059
-          ],
-          [
-            107.589865,
-            -6.9458161
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1197845691,
-        "destination:lanes": "Purbaleunyi;Kopo Sayati;Lapangan Udara Sulaiman|Caringin;Pasir Koja;Holis;Cibeureum|Peta;Panjunan;Astana Anyar",
-        "highway": "trunk",
-        "lanes": "3",
-        "name": "Jalan Soekarno-Hatta",
-        "name:en": "Soekarno Hatta Boulevard",
-        "name:etymology:wikidata": "Q76127;Q29050",
-        "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
-        "oneway": "yes",
-        "ref": "11",
-        "turn:lanes": "slight_left;through|through|through;right"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             107.6273607,
             -6.9260252
           ],
@@ -3029,41 +2860,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.5897088,
-            -6.945521
-          ],
-          [
-            107.5897357,
-            -6.9454843
-          ],
-          [
-            107.5898634,
-            -6.9453375
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1226049787,
-        "alt_name": "Jalan Kopo",
-        "destination": "Peta;Panjunan;Astana Anyar",
-        "destination:ref": "106",
-        "flood_prone": "yes",
-        "highway": "primary",
-        "lanes": "2",
-        "name": "Jalan Kyai Haji Wahid Hasyim",
-        "name:etymology:wikidata": "Q981398",
-        "name:etymology:wikipedia": "id:Abdul Wahid Hasyim",
-        "oneway": "yes",
-        "ref": "106",
-        "reg_ref": "22-00-106-11K"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             107.5896397,
             -6.9457186
           ],
@@ -3109,36 +2905,6 @@
         "oneway": "yes",
         "sidewalk:left": "separate",
         "sidewalk:right": "no"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            107.5898634,
-            -6.9453375
-          ],
-          [
-            107.5899199,
-            -6.9452949
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1301231966,
-        "alt_name": "Jalan Kopo",
-        "destination": "Peta;Panjunan;Astana Anyar",
-        "destination:ref": "106",
-        "flood_prone": "yes",
-        "highway": "primary",
-        "lanes": "2",
-        "name": "Jalan Kyai Haji Wahid Hasyim",
-        "name:etymology:wikidata": "Q981398",
-        "name:etymology:wikipedia": "id:Abdul Wahid Hasyim",
-        "oneway": "yes",
-        "ref": "106"
       }
     },
     {

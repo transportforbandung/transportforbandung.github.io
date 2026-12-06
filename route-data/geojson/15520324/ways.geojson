@@ -773,8 +773,8 @@
             -6.9187651
           ],
           [
-            107.5869453,
-            -6.9187438
+            107.5869444,
+            -6.9187456
           ]
         ]
       },
@@ -787,6 +787,48 @@
         "name:etymology:wikidata": "Q2367329",
         "name:etymology:wikipedia": "id:Soedirman",
         "oneway": "yes",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5850256,
+            -6.918493
+          ],
+          [
+            107.5851113,
+            -6.9185047
+          ],
+          [
+            107.585311,
+            -6.9185321
+          ],
+          [
+            107.5855241,
+            -6.9185613
+          ],
+          [
+            107.5856126,
+            -6.9185871
+          ],
+          [
+            107.5863164,
+            -6.9186805
+          ]
+        ]
+      },
+      "properties": {
+        "id": 318891918,
+        "highway": "primary",
+        "lanes": "2",
+        "name": "Jalan Jendral Sudirman",
+        "name:etymology:wikidata": "Q2367329",
+        "name:etymology:wikipedia": "id:Soedirman",
+        "oneway": "no",
         "surface": "asphalt"
       }
     },
@@ -1115,7 +1157,6 @@
       },
       "properties": {
         "id": 330592464,
-        "access": "destination",
         "avgspeed": "30",
         "highway": "primary",
         "lanes": "4",
@@ -1557,24 +1598,16 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.5869453,
-            -6.9187438
+            107.5869444,
+            -6.9187456
           ],
           [
-            107.5868128,
-            -6.9187411
+            107.5868093,
+            -6.9187358
           ],
           [
-            107.5867487,
-            -6.918738
-          ],
-          [
-            107.5866461,
-            -6.9187467
-          ],
-          [
-            107.5865662,
-            -6.9187469
+            107.5865697,
+            -6.9187162
           ]
         ]
       },
@@ -1587,6 +1620,80 @@
         "name:etymology:wikidata": "Q2367329",
         "name:etymology:wikipedia": "id:Soedirman",
         "oneway": "yes",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5812029,
+            -6.9180431
+          ],
+          [
+            107.5813371,
+            -6.9180599
+          ],
+          [
+            107.5819759,
+            -6.9181302
+          ],
+          [
+            107.5823372,
+            -6.9181745
+          ],
+          [
+            107.5826917,
+            -6.9182157
+          ],
+          [
+            107.5828322,
+            -6.9182331
+          ],
+          [
+            107.5831691,
+            -6.9182735
+          ],
+          [
+            107.583279,
+            -6.918286
+          ],
+          [
+            107.5833406,
+            -6.9182929
+          ],
+          [
+            107.5836096,
+            -6.9183232
+          ],
+          [
+            107.5840229,
+            -6.9183724
+          ],
+          [
+            107.5842137,
+            -6.9183951
+          ],
+          [
+            107.5843974,
+            -6.918417
+          ],
+          [
+            107.5850256,
+            -6.918493
+          ]
+        ]
+      },
+      "properties": {
+        "id": 492887191,
+        "highway": "primary",
+        "lanes": "2",
+        "name": "Jalan Jendral Sudirman",
+        "name:etymology:wikidata": "Q2367329",
+        "name:etymology:wikipedia": "id:Soedirman",
+        "oneway": "no",
         "surface": "asphalt"
       }
     },
@@ -2245,73 +2352,6 @@
         "sidewalk:left": "separate",
         "sidewalk:right": "no",
         "turn:lanes": "through|through"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            107.5865662,
-            -6.9187469
-          ],
-          [
-            107.586377,
-            -6.9187222
-          ]
-        ]
-      },
-      "properties": {
-        "id": 690179093,
-        "highway": "primary",
-        "lanes": "2",
-        "name": "Jalan Jendral Sudirman",
-        "name:etymology:wikidata": "Q2367329",
-        "name:etymology:wikipedia": "id:Soedirman",
-        "oneway": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            107.586377,
-            -6.9187222
-          ],
-          [
-            107.5863067,
-            -6.9187088
-          ],
-          [
-            107.5855207,
-            -6.9186023
-          ],
-          [
-            107.5853065,
-            -6.918572
-          ],
-          [
-            107.5850994,
-            -6.9185436
-          ],
-          [
-            107.5850179,
-            -6.9185338
-          ]
-        ]
-      },
-      "properties": {
-        "id": 704474209,
-        "highway": "primary",
-        "lanes": "2",
-        "name": "Jalan Jendral Sudirman",
-        "name:etymology:wikidata": "Q2367329",
-        "name:etymology:wikipedia": "id:Soedirman",
-        "oneway": "yes",
-        "surface": "asphalt"
       }
     },
     {
@@ -3894,72 +3934,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.5850179,
-            -6.9185338
-          ],
-          [
-            107.584208,
-            -6.9184389
-          ],
-          [
-            107.5840139,
-            -6.918418
-          ],
-          [
-            107.5839721,
-            -6.918413
-          ],
-          [
-            107.583604,
-            -6.9183703
-          ],
-          [
-            107.5833368,
-            -6.9183393
-          ],
-          [
-            107.5829636,
-            -6.9182959
-          ],
-          [
-            107.5823326,
-            -6.9182237
-          ],
-          [
-            107.5819763,
-            -6.9181852
-          ],
-          [
-            107.5813282,
-            -6.9181174
-          ],
-          [
-            107.5812663,
-            -6.9180975
-          ],
-          [
-            107.5812049,
-            -6.9180481
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1234518449,
-        "highway": "primary",
-        "lanes": "2",
-        "name": "Jalan Jendral Sudirman",
-        "name:etymology:wikidata": "Q2367329",
-        "name:etymology:wikipedia": "id:Soedirman",
-        "oneway": "yes",
-        "surface": "asphalt"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             107.5767383,
             -6.9175655
           ],
@@ -4586,8 +4560,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.5812049,
-            -6.9180481
+            107.5812029,
+            -6.9180431
           ],
           [
             107.5805863,
@@ -4662,6 +4636,36 @@
         "sidewalk:both": "separate",
         "surface": "asphalt",
         "width": "9.6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5863164,
+            -6.9186805
+          ],
+          [
+            107.5865325,
+            -6.9187106
+          ],
+          [
+            107.5865697,
+            -6.9187162
+          ]
+        ]
+      },
+      "properties": {
+        "id": 1588268069,
+        "highway": "primary",
+        "lanes": "2",
+        "name": "Jalan Jendral Sudirman",
+        "name:etymology:wikidata": "Q2367329",
+        "name:etymology:wikipedia": "id:Soedirman",
+        "oneway": "yes",
+        "surface": "asphalt"
       }
     }
   ]

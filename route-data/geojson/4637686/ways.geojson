@@ -196,6 +196,9 @@
         "id": 4623277,
         "avgspeed": "30",
         "bicycle": "yes",
+        "cycleway:left": "lane",
+        "cycleway:left:lane": "advisory",
+        "cycleway:right": "no",
         "foot": "yes",
         "highway": "secondary",
         "lanes": "2",
@@ -893,6 +896,9 @@
       "properties": {
         "id": 153305906,
         "avgspeed": "30",
+        "cycleway:left": "lane",
+        "cycleway:left:lane": "advisory",
+        "cycleway:right": "no",
         "highway": "secondary",
         "lanes": "2",
         "name": "Jalan Siliwangi",
@@ -997,7 +1003,8 @@
         "id": 153340105,
         "avgspeed": "30",
         "bicycle": "yes",
-        "cycleway:both": "no",
+        "cycleway": "lane",
+        "cycleway:lane": "advisory",
         "foot": "yes",
         "highway": "secondary",
         "lanes": "2",
@@ -1131,6 +1138,8 @@
         "avgspeed": "30",
         "bicycle": "yes",
         "bridge": "yes",
+        "cycleway": "lane",
+        "cycleway:lane": "advisory",
         "foot": "yes",
         "highway": "secondary",
         "lanes": "2",
@@ -1210,6 +1219,8 @@
         "id": 168549936,
         "avgspeed": "30",
         "bicycle": "yes",
+        "cycleway": "lane",
+        "cycleway:lane": "advisory",
         "foot": "yes",
         "highway": "secondary",
         "lanes": "2",
@@ -1693,8 +1704,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.6193443,
-            -6.89924
+            107.6191037,
+            -6.8992313
+          ],
+          [
+            107.6192792,
+            -6.8992321
           ],
           [
             107.619731,
@@ -1750,6 +1765,9 @@
         "id": 318054781,
         "avgspeed": "30",
         "bicycle": "yes",
+        "cycleway:left": "lane",
+        "cycleway:left:lane": "advisory",
+        "cycleway:right": "no",
         "foot": "yes",
         "highway": "secondary",
         "lanes": "2",
@@ -1820,7 +1838,7 @@
         "avgspeed": "30",
         "destination": "Jalaprang;Pahlawan;Cikutra;Cicaheum",
         "highway": "trunk",
-        "lanes": "1",
+        "lanes": "2",
         "loc_name": "Jalan Surapati",
         "name": "Jalan Surapati",
         "name:en": "Untung Surapati Avenue",
@@ -1850,12 +1868,8 @@
             -6.8992313
           ],
           [
-            107.6192777,
-            -6.8992377
-          ],
-          [
-            107.6193443,
-            -6.89924
+            107.6191037,
+            -6.8992313
           ]
         ]
       },
@@ -2010,6 +2024,9 @@
         "id": 318222714,
         "avgspeed": "30",
         "bicycle": "yes",
+        "cycleway:left": "lane",
+        "cycleway:left:lane": "advisory",
+        "cycleway:right": "no",
         "foot": "yes",
         "highway": "secondary",
         "lanes": "2",
@@ -2041,6 +2058,9 @@
         "id": 318222715,
         "avgspeed": "30",
         "bicycle": "yes",
+        "cycleway:left": "lane",
+        "cycleway:left:lane": "advisory",
+        "cycleway:right": "no",
         "foot": "yes",
         "highway": "secondary",
         "lanes": "2",
@@ -2076,6 +2096,9 @@
         "id": 318222716,
         "avgspeed": "30",
         "bicycle": "yes",
+        "cycleway:left": "lane",
+        "cycleway:left:lane": "advisory",
+        "cycleway:right": "no",
         "foot": "yes",
         "highway": "secondary",
         "lanes": "2",
@@ -2553,6 +2576,9 @@
         "id": 330713250,
         "avgspeed": "30",
         "bicycle": "yes",
+        "cycleway:left": "lane",
+        "cycleway:left:lane": "advisory",
+        "cycleway:right": "no",
         "foot": "yes",
         "highway": "secondary",
         "lanes": "1",
@@ -3529,6 +3555,9 @@
         "id": 567658642,
         "avgspeed": "30",
         "bicycle": "yes",
+        "cycleway:left": "lane",
+        "cycleway:left:lane": "advisory",
+        "cycleway:right": "no",
         "foot": "yes",
         "highway": "secondary",
         "lanes": "2",
@@ -4118,6 +4147,9 @@
         "id": 1109643489,
         "avgspeed": "30",
         "bicycle": "yes",
+        "cycleway:left": "lane",
+        "cycleway:left:lane": "advisory",
+        "cycleway:right": "no",
         "foot": "yes",
         "highway": "secondary",
         "lanes": "1",
