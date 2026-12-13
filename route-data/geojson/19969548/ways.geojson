@@ -7,6 +7,198 @@
         "type": "LineString",
         "coordinates": [
           [
+            107.5761151,
+            -6.9132715
+          ],
+          [
+            107.5762053,
+            -6.9133088
+          ],
+          [
+            107.5762519,
+            -6.9133265
+          ],
+          [
+            107.5765322,
+            -6.9134206
+          ],
+          [
+            107.5766744,
+            -6.9134545
+          ],
+          [
+            107.5768473,
+            -6.9134956
+          ],
+          [
+            107.5771173,
+            -6.9135481
+          ],
+          [
+            107.5772702,
+            -6.9135797
+          ],
+          [
+            107.5775341,
+            -6.9136343
+          ],
+          [
+            107.5776073,
+            -6.9136496
+          ]
+        ]
+      },
+      "properties": {
+        "id": 4567680,
+        "avgspeed": "30",
+        "destination:lanes": "Garuda;Pajajaran;Husein Sastranegara;Pasir Kaliki|Rajawali;Ciroyom;Kebonjati;Gardujati|Sudirman;Suryani;Jamika;Holis",
+        "highway": "trunk",
+        "lanes": "3",
+        "name": "Jalan Rajawali Timur",
+        "oneway": "yes",
+        "sidewalk:both": "separate",
+        "turn:lanes": "left|through|through;right"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.586626,
+            -6.9153833
+          ],
+          [
+            107.5866683,
+            -6.9153925
+          ],
+          [
+            107.5867508,
+            -6.9154106
+          ],
+          [
+            107.5869012,
+            -6.9154497
+          ],
+          [
+            107.5869343,
+            -6.9154441
+          ],
+          [
+            107.5869612,
+            -6.9154328
+          ],
+          [
+            107.5870048,
+            -6.9153946
+          ],
+          [
+            107.5870887,
+            -6.9153212
+          ],
+          [
+            107.5878799,
+            -6.9146694
+          ],
+          [
+            107.5883109,
+            -6.9143017
+          ]
+        ]
+      },
+      "properties": {
+        "id": 4625283,
+        "avgspeed": "15",
+        "highway": "tertiary",
+        "name": "Jalan Ciroyom Timur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5883109,
+            -6.9143017
+          ],
+          [
+            107.5881204,
+            -6.9141642
+          ],
+          [
+            107.5879365,
+            -6.9140667
+          ],
+          [
+            107.587744,
+            -6.9139983
+          ]
+        ]
+      },
+      "properties": {
+        "id": 4625285,
+        "avgspeed": "15",
+        "highway": "service",
+        "oneway": "yes",
+        "smoothness": "very_bad"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5858278,
+            -6.9159293
+          ],
+          [
+            107.5859932,
+            -6.9153797
+          ],
+          [
+            107.5860167,
+            -6.9153202
+          ],
+          [
+            107.5860221,
+            -6.9153046
+          ],
+          [
+            107.5860355,
+            -6.9152879
+          ],
+          [
+            107.586065,
+            -6.9152746
+          ],
+          [
+            107.5861069,
+            -6.9152733
+          ],
+          [
+            107.586626,
+            -6.9153833
+          ]
+        ]
+      },
+      "properties": {
+        "id": 4625286,
+        "avgspeed": "15",
+        "highway": "tertiary",
+        "name": "Jalan Ciroyom Barat",
+        "ref": "10046",
+        "reg_ref": "22-10-10046"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             107.5690911,
             -6.9104213
           ],
@@ -39,7 +231,8 @@
         "lanes": "2",
         "name": "Jalan Rajawali Barat",
         "oneway": "yes",
-        "ref": "11"
+        "ref": "11",
+        "sidewalk:left": "separate"
       }
     },
     {
@@ -3566,6 +3759,10 @@
             -6.9097197
           ],
           [
+            107.568863,
+            -6.9100442
+          ],
+          [
             107.5690329,
             -6.910325
           ],
@@ -3678,114 +3875,6 @@
         "highway": "trunk",
         "lanes": "2",
         "name": "Jalan Jend. H. Amir Machmud",
-        "oneway": "yes",
-        "ref": "11"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            107.5726494,
-            -6.9160588
-          ],
-          [
-            107.5725877,
-            -6.9160082
-          ],
-          [
-            107.5723951,
-            -6.9158397
-          ],
-          [
-            107.5723517,
-            -6.9157991
-          ],
-          [
-            107.5723391,
-            -6.9157848
-          ],
-          [
-            107.5723301,
-            -6.9157722
-          ],
-          [
-            107.5722375,
-            -6.9156485
-          ],
-          [
-            107.572177,
-            -6.9155626
-          ],
-          [
-            107.5721362,
-            -6.9155047
-          ],
-          [
-            107.5718511,
-            -6.9150245
-          ],
-          [
-            107.5716761,
-            -6.9147668
-          ],
-          [
-            107.5715854,
-            -6.9146219
-          ]
-        ]
-      },
-      "properties": {
-        "id": 223676548,
-        "highway": "trunk",
-        "lanes": "2",
-        "name": "Jalan Jendral Sudirman",
-        "name:etymology:wikidata": "Q2367329",
-        "name:etymology:wikipedia": "id:Soedirman",
-        "oneway": "yes",
-        "ref": "11",
-        "surface": "asphalt"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            107.5755571,
-            -6.9135373
-          ],
-          [
-            107.5754392,
-            -6.9138457
-          ],
-          [
-            107.5752572,
-            -6.9143562
-          ],
-          [
-            107.5749328,
-            -6.9153687
-          ],
-          [
-            107.5748897,
-            -6.9155407
-          ]
-        ]
-      },
-      "properties": {
-        "id": 254609694,
-        "access": "yes",
-        "bicycle": "yes",
-        "bus": "yes",
-        "driving_side": "right",
-        "foot": "yes",
-        "highway": "primary",
-        "lanes": "2",
-        "name": "Jalan Elang",
         "oneway": "yes",
         "ref": "11"
       }
@@ -4018,68 +4107,64 @@
             -6.9106678
           ],
           [
-            107.569668,
-            -6.9107436
+            107.569666,
+            -6.9107489
           ],
           [
-            107.5697302,
-            -6.910768
+            107.5697255,
+            -6.910774
           ],
           [
-            107.5699681,
-            -6.910861
+            107.5699607,
+            -6.910873
           ],
           [
-            107.5701462,
-            -6.9109306
+            107.5701428,
+            -6.9109472
           ],
           [
-            107.5702926,
-            -6.9109879
+            107.5702872,
+            -6.9110052
           ],
           [
-            107.5704868,
-            -6.9110639
+            107.5704754,
+            -6.9110799
           ],
           [
-            107.5705813,
-            -6.9111009
+            107.570576,
+            -6.9111185
           ],
           [
-            107.570662,
-            -6.9111324
+            107.570654,
+            -6.9111473
           ],
           [
-            107.5710798,
-            -6.9112958
+            107.5710763,
+            -6.9113099
           ],
           [
             107.5715519,
-            -6.9114805
+            -6.9114902
           ],
           [
-            107.5717818,
-            -6.9115704
+            107.5717765,
+            -6.9115792
           ],
           [
-            107.5718363,
-            -6.9115918
+            107.5718328,
+            -6.9116015
           ],
           [
-            107.5720087,
-            -6.9116592
+            107.5720034,
+            -6.9116689
           ],
           [
-            107.5723261,
-            -6.9117833
+            107.5725738,
+            -6.911888
           ],
           [
-            107.5725782,
-            -6.9118819
-          ],
-          [
-            107.5729282,
-            -6.9120185
+            107.5729291,
+            -6.912022
           ]
         ]
       },
@@ -4090,7 +4175,206 @@
         "lanes": "3",
         "name": "Jalan Rajawali Barat",
         "oneway": "yes",
-        "ref": "11"
+        "ref": "11",
+        "sidewalk:both": "separate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5776073,
+            -6.9136496
+          ],
+          [
+            107.5777852,
+            -6.9136819
+          ],
+          [
+            107.5779151,
+            -6.9137309
+          ],
+          [
+            107.5781856,
+            -6.913799
+          ],
+          [
+            107.5783508,
+            -6.913834
+          ],
+          [
+            107.5783874,
+            -6.9138419
+          ],
+          [
+            107.5785622,
+            -6.9138805
+          ],
+          [
+            107.5787762,
+            -6.9139254
+          ],
+          [
+            107.5797055,
+            -6.9141348
+          ],
+          [
+            107.579747,
+            -6.9141453
+          ],
+          [
+            107.5799521,
+            -6.9141897
+          ],
+          [
+            107.5802819,
+            -6.9142612
+          ],
+          [
+            107.5811363,
+            -6.9144571
+          ],
+          [
+            107.5811751,
+            -6.9144647
+          ],
+          [
+            107.5812252,
+            -6.914476
+          ],
+          [
+            107.5813465,
+            -6.9145043
+          ],
+          [
+            107.581465,
+            -6.9145319
+          ],
+          [
+            107.5817067,
+            -6.9145944
+          ],
+          [
+            107.5817861,
+            -6.9146158
+          ],
+          [
+            107.5822849,
+            -6.9147532
+          ],
+          [
+            107.5823112,
+            -6.9147609
+          ],
+          [
+            107.5824997,
+            -6.9148158
+          ]
+        ]
+      },
+      "properties": {
+        "id": 318231954,
+        "avgspeed": "30",
+        "highway": "primary",
+        "lanes": "3",
+        "name": "Jalan Rajawali Timur",
+        "oneway": "yes",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5833358,
+            -6.915074
+          ],
+          [
+            107.5835594,
+            -6.9151467
+          ],
+          [
+            107.5840232,
+            -6.9153004
+          ],
+          [
+            107.5842925,
+            -6.915391
+          ],
+          [
+            107.5852149,
+            -6.9157051
+          ]
+        ]
+      },
+      "properties": {
+        "id": 318891916,
+        "avgspeed": "30",
+        "highway": "primary",
+        "lanes": "2",
+        "name": "Jalan Rajawali Timur",
+        "oneway": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5852149,
+            -6.9157051
+          ],
+          [
+            107.5853724,
+            -6.9157654
+          ],
+          [
+            107.5855994,
+            -6.9158493
+          ],
+          [
+            107.5858278,
+            -6.9159293
+          ]
+        ]
+      },
+      "properties": {
+        "id": 318891920,
+        "avgspeed": "30",
+        "highway": "primary",
+        "lanes": "2",
+        "name": "Jalan Rajawali Timur",
+        "oneway": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.575721,
+            -6.9131092
+          ],
+          [
+            107.5758021,
+            -6.913142
+          ]
+        ]
+      },
+      "properties": {
+        "id": 331452014,
+        "highway": "trunk",
+        "lanes": "3",
+        "name": "Jalan Rajawali Barat",
+        "oneway": "yes",
+        "sidewalk:both": "separate",
+        "surface": "paved"
       }
     },
     {
@@ -7957,32 +8241,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.5709482,
-            -6.9135101
-          ],
-          [
-            107.5707437,
-            -6.9131662
-          ]
-        ]
-      },
-      "properties": {
-        "id": 553660010,
-        "highway": "trunk",
-        "lanes": "2",
-        "name": "Jalan Jendral Sudirman",
-        "name:etymology:wikidata": "Q2367329",
-        "name:etymology:wikipedia": "id:Soedirman",
-        "oneway": "yes",
-        "ref": "11"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             107.5408249,
             -6.872758
           ],
@@ -8290,61 +8548,6 @@
         "highway": "secondary",
         "name": "Jalan Cihampelas-Tanjungjaya",
         "source": "Yahoo hires"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            107.5698951,
-            -6.9119365
-          ],
-          [
-            107.5697893,
-            -6.9117669
-          ],
-          [
-            107.569777,
-            -6.9117459
-          ],
-          [
-            107.5696479,
-            -6.9115248
-          ],
-          [
-            107.5696333,
-            -6.9115004
-          ],
-          [
-            107.569579,
-            -6.9114097
-          ],
-          [
-            107.5692741,
-            -6.9108999
-          ],
-          [
-            107.5691136,
-            -6.9106315
-          ],
-          [
-            107.5689887,
-            -6.9104164
-          ]
-        ]
-      },
-      "properties": {
-        "id": 559497471,
-        "destination": "Kebon Kopi;Cimindi;Cimahi",
-        "highway": "trunk",
-        "lanes": "2",
-        "name": "Jalan Jendral Sudirman",
-        "name:etymology:wikidata": "Q2367329",
-        "name:etymology:wikipedia": "id:Soedirman",
-        "oneway": "yes",
-        "ref": "11"
       }
     },
     {
@@ -13296,28 +13499,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.5704088,
-            -6.9126179
-          ],
-          [
-            107.5703429,
-            -6.9126894
-          ]
-        ]
-      },
-      "properties": {
-        "id": 710788116,
-        "destination:forward": "Kebon Kopi;Cimindi;Cimahi",
-        "highway": "trunk_link",
-        "oneway": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             107.5021628,
             -6.9116457
           ],
@@ -13567,36 +13748,6 @@
         "ref": "11",
         "surface": "asphalt",
         "width": "5"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            107.5703429,
-            -6.9126894
-          ],
-          [
-            107.5701276,
-            -6.9123274
-          ],
-          [
-            107.5698951,
-            -6.9119365
-          ]
-        ]
-      },
-      "properties": {
-        "id": 775848651,
-        "highway": "trunk",
-        "lanes": "2",
-        "name": "Jalan Jendral Sudirman",
-        "name:etymology:wikidata": "Q2367329",
-        "name:etymology:wikipedia": "id:Soedirman",
-        "oneway": "yes",
-        "ref": "11"
       }
     },
     {
@@ -15374,40 +15525,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.5715854,
-            -6.9146219
-          ],
-          [
-            107.5714942,
-            -6.914459
-          ],
-          [
-            107.5711634,
-            -6.9138939
-          ],
-          [
-            107.5709482,
-            -6.9135101
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1111190609,
-        "highway": "trunk",
-        "lanes": "2",
-        "name": "Jalan Jendral Sudirman",
-        "name:etymology:wikidata": "Q2367329",
-        "name:etymology:wikipedia": "id:Soedirman",
-        "oneway": "yes",
-        "ref": "11"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             107.5587916,
             -6.8934809
           ],
@@ -15472,133 +15589,34 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.5748897,
-            -6.9155407
+            107.5824997,
+            -6.9148158
           ],
           [
-            107.5748405,
-            -6.9157106
+            107.5825485,
+            -6.9148303
           ],
           [
-            107.5747136,
-            -6.9160776
+            107.5828858,
+            -6.9149273
           ],
           [
-            107.5746349,
-            -6.9162861
+            107.5830554,
+            -6.9149788
           ],
           [
-            107.5745343,
-            -6.9165393
-          ],
-          [
-            107.5744542,
-            -6.9167428
-          ],
-          [
-            107.5744284,
-            -6.9168081
-          ],
-          [
-            107.574422,
-            -6.9168274
-          ],
-          [
-            107.5743886,
-            -6.9169098
-          ],
-          [
-            107.5743593,
-            -6.9169831
+            107.5833358,
+            -6.915074
           ]
         ]
       },
       "properties": {
-        "id": 1151221549,
-        "bicycle": "yes",
-        "bus": "yes",
-        "destination:lanes": "Holis;Pasir Koja;Caringin;Kopo|Cijerah;Cigondewah;Cimindi;Cimahi",
-        "driving_side": "right",
-        "foot": "yes",
+        "id": 1112162084,
+        "avgspeed": "30",
         "highway": "primary",
         "lanes": "2",
-        "name": "Jalan Elang",
-        "oneway": "yes",
-        "ref": "11",
-        "turn:lanes": "slight_left|slight_right;right"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            107.5741781,
-            -6.9171402
-          ],
-          [
-            107.5739782,
-            -6.9170834
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1151221559,
-        "highway": "trunk",
-        "lanes": "2",
-        "name": "Jalan Jendral Sudirman",
-        "name:etymology:wikidata": "Q2367329",
-        "name:etymology:wikipedia": "id:Soedirman",
-        "oneway": "yes",
-        "ref": "11",
-        "surface": "asphalt"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            107.5743593,
-            -6.9169831
-          ],
-          [
-            107.5743057,
-            -6.917003
-          ],
-          [
-            107.5742604,
-            -6.9170262
-          ],
-          [
-            107.5742223,
-            -6.9170598
-          ],
-          [
-            107.5741939,
-            -6.9171018
-          ],
-          [
-            107.5741781,
-            -6.9171402
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1151221563,
-        "avgspeed": "15",
-        "highway": "trunk",
-        "junction": "circular",
-        "lanes": "4",
-        "lanes:backward": "2",
-        "lanes:forward": "2",
-        "name": "Bunderan Cibeureum",
-        "oneway": "no",
-        "ref": "11",
-        "turn:lanes:backward": "slight_left|slight_left",
-        "turn:lanes:forward": "slight_right|slight_right"
+        "name": "Jalan Rajawali Timur",
+        "oneway": "yes"
       }
     },
     {
@@ -16129,52 +16147,48 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.5729282,
-            -6.9120185
+            107.5729291,
+            -6.912022
           ],
           [
-            107.5729439,
-            -6.9120247
-          ],
-          [
-            107.573014,
+            107.5730069,
             -6.9120524
           ],
           [
-            107.5733246,
-            -6.9121739
+            107.5733202,
+            -6.912173
           ],
           [
-            107.5735241,
-            -6.9122519
+            107.573525,
+            -6.9122537
           ],
           [
-            107.5736798,
-            -6.9123128
+            107.5736807,
+            -6.9123137
           ],
           [
             107.5737227,
-            -6.9123296
+            -6.9123287
           ],
           [
             107.5741069,
-            -6.9124804
+            -6.9124822
           ],
           [
-            107.5746597,
-            -6.9126961
+            107.574657,
+            -6.9126926
           ],
           [
-            107.5747971,
+            107.5748015,
             -6.9127499
           ],
           [
-            107.5748397,
-            -6.9127665
+            107.5748388,
+            -6.9127656
           ],
           [
             107.575213,
-            -6.9129126
+            -6.91291
           ],
           [
             107.5753191,
@@ -16195,6 +16209,7 @@
         "name": "Jalan Rajawali Barat",
         "oneway": "yes",
         "ref": "11",
+        "sidewalk:both": "separate",
         "turn:lanes": "through|through|right"
       }
     },
@@ -16252,98 +16267,6 @@
         "name": "Jalan Jend. H. Amir Machmud",
         "oneway": "no",
         "ref": "11"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            107.575721,
-            -6.9131092
-          ],
-          [
-            107.5755571,
-            -6.9135373
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1363794525,
-        "access": "yes",
-        "bicycle": "yes",
-        "bus": "yes",
-        "driving_side": "right",
-        "foot": "yes",
-        "highway": "primary",
-        "lanes": "2",
-        "name": "Jalan Elang",
-        "oneway": "yes",
-        "ref": "11"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            107.5739782,
-            -6.9170834
-          ],
-          [
-            107.573923,
-            -6.9170553
-          ],
-          [
-            107.5738704,
-            -6.9170283
-          ],
-          [
-            107.5738338,
-            -6.917006
-          ],
-          [
-            107.5737998,
-            -6.9169824
-          ],
-          [
-            107.5734252,
-            -6.9166919
-          ],
-          [
-            107.5732134,
-            -6.9165099
-          ],
-          [
-            107.5730056,
-            -6.9163499
-          ],
-          [
-            107.5728826,
-            -6.9162495
-          ],
-          [
-            107.5727925,
-            -6.9161762
-          ],
-          [
-            107.5726494,
-            -6.9160588
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1364319042,
-        "highway": "trunk",
-        "lanes": "2",
-        "name": "Jalan Jendral Sudirman",
-        "name:etymology:wikidata": "Q2367329",
-        "name:etymology:wikipedia": "id:Soedirman",
-        "oneway": "yes",
-        "ref": "11",
-        "surface": "asphalt"
       }
     },
     {
@@ -16414,6 +16337,7 @@
         "name": "Jalan Rajawali Barat",
         "oneway": "yes",
         "ref": "11",
+        "sidewalk:both": "separate",
         "turn:lanes": "through|through|right"
       }
     },
@@ -16718,6 +16642,33 @@
         "type": "LineString",
         "coordinates": [
           [
+            107.5758021,
+            -6.913142
+          ],
+          [
+            107.5761151,
+            -6.9132715
+          ]
+        ]
+      },
+      "properties": {
+        "id": 1447411891,
+        "avgspeed": "30",
+        "destination:lanes": "Garuda;Pajajaran;Husein Sastranegara;Pasir Kaliki|Rajawali;Ciroyom;Kebonjati;Gardujati|Sudirman;Suryani;Jamika;Holis",
+        "highway": "trunk",
+        "lanes": "3",
+        "name": "Jalan Rajawali Timur",
+        "oneway": "yes",
+        "sidewalk:both": "separate",
+        "turn:lanes": "left|through|through;right"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             107.4036809,
             -6.991683
           ],
@@ -16764,58 +16715,6 @@
         "highway": "secondary",
         "motorcycle": "yes",
         "source": "Yahoo hires"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            107.5707437,
-            -6.9131662
-          ],
-          [
-            107.5706192,
-            -6.912957
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1465787299,
-        "highway": "trunk",
-        "lanes": "2",
-        "name": "Jalan Jendral Sudirman",
-        "name:etymology:wikidata": "Q2367329",
-        "name:etymology:wikipedia": "id:Soedirman",
-        "oneway": "yes",
-        "ref": "11"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            107.5706192,
-            -6.912957
-          ],
-          [
-            107.5704088,
-            -6.9126179
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1465787300,
-        "highway": "trunk",
-        "lanes": "2",
-        "name": "Jalan Jendral Sudirman",
-        "name:etymology:wikidata": "Q2367329",
-        "name:etymology:wikipedia": "id:Soedirman",
-        "oneway": "yes",
-        "ref": "11"
       }
     },
     {

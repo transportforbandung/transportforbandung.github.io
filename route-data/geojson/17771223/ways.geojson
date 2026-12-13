@@ -325,10 +325,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.6562379,
-            -6.9021633
-          ],
-          [
             107.6561678,
             -6.9021519
           ],
@@ -526,11 +522,11 @@
             -6.9256072
           ],
           [
-            107.6036969,
-            -6.9271072
+            107.6036907,
+            -6.9270404
           ],
           [
-            107.6036918,
+            107.6036821,
             -6.9271992
           ]
         ]
@@ -552,15 +548,15 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.6036918,
+            107.6036821,
             -6.9271992
           ],
           [
-            107.6036329,
-            -6.9280445
+            107.6036214,
+            -6.9280454
           ],
           [
-            107.6035899,
+            107.6035864,
             -6.9285343
           ],
           [
@@ -609,6 +605,7 @@
         "name:etymology:wikidata": "Q7108909",
         "name:etymology:wikipedia": "id:Oto Iskandar di Nata",
         "oneway": "yes",
+        "sidewalk:both": "separate",
         "surface": "asphalt"
       }
     },
@@ -644,11 +641,11 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.6032271,
+            107.6032179,
             -6.9338577
           ],
           [
-            107.603223,
+            107.6032168,
             -6.9339734
           ],
           [
@@ -687,15 +684,19 @@
             -6.9326292
           ],
           [
-            107.603267,
-            -6.9332705
+            107.6032516,
+            -6.933269
           ],
           [
-            107.6032353,
+            107.6032319,
+            -6.9334958
+          ],
+          [
+            107.6032214,
             -6.9337195
           ],
           [
-            107.6032271,
+            107.6032179,
             -6.9338577
           ]
         ]
@@ -708,6 +709,7 @@
         "name:etymology:wikidata": "Q7108909",
         "name:etymology:wikipedia": "id:Oto Iskandar di Nata",
         "oneway": "yes",
+        "sidewalk:both": "separate",
         "surface": "asphalt"
       }
     },
@@ -3846,8 +3848,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.6571633,
-            -6.9022188
+            107.6573116,
+            -6.9022128
           ],
           [
             107.6568007,
@@ -4161,6 +4163,10 @@
           [
             107.5952859,
             -6.9459928
+          ],
+          [
+            107.5952945,
+            -6.9458848
           ],
           [
             107.595295,
@@ -5555,35 +5561,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.6573116,
-            -6.9022128
-          ],
-          [
-            107.6572534,
-            -6.9022149
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1193893093,
-        "avgspeed": "30",
-        "destination:lanes": "Terminal Cicaheum;Cicadas|Cicadas;Cikutra",
-        "highway": "trunk",
-        "lanes": "2",
-        "name": "Jalan Jenderal Ahmad Yani",
-        "name:en": "Ahmad Yani Avenue",
-        "name:etymology:wikidata": "Q2992817",
-        "name:etymology:wikipedia": "id:Ahmad Yani",
-        "oneway": "yes",
-        "turn:lanes": "left;through|through"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             107.6707829,
             -6.9042441
           ],
@@ -6341,8 +6318,16 @@
             -6.9021785
           ],
           [
-            107.6562379,
-            -6.9021633
+            107.6562496,
+            -6.9021649
+          ],
+          [
+            107.6562386,
+            -6.9021628
+          ],
+          [
+            107.6561678,
+            -6.9021519
           ]
         ]
       },
@@ -7097,35 +7082,6 @@
         "name:etymology:wikipedia": "id:Ahmad Yani",
         "oneway": "yes",
         "surface": "asphalt"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            107.6572534,
-            -6.9022149
-          ],
-          [
-            107.6571633,
-            -6.9022188
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1284770698,
-        "avgspeed": "30",
-        "destination:lanes": "Terminal Cicaheum;Cicadas|Cicadas;Cikutra",
-        "highway": "trunk",
-        "lanes": "2",
-        "name": "Jalan Jenderal Ahmad Yani",
-        "name:en": "Ahmad Yani Avenue",
-        "name:etymology:wikidata": "Q317291",
-        "name:etymology:wikipedia": "id:Abdul Haris Nasution",
-        "oneway": "yes",
-        "turn:lanes": "left;through|through"
       }
     },
     {

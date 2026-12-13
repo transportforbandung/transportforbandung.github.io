@@ -327,6 +327,7 @@
         "lanes": "3",
         "name": "Jalan Rajawali Timur",
         "oneway": "yes",
+        "sidewalk:both": "separate",
         "turn:lanes": "left|through|through;right"
       }
     },
@@ -1038,20 +1039,20 @@
             -6.9136496
           ],
           [
-            107.5777772,
-            -6.9136868
+            107.5777852,
+            -6.9136819
           ],
           [
-            107.5779128,
-            -6.9137286
+            107.5779151,
+            -6.9137309
           ],
           [
-            107.5781891,
-            -6.9137955
+            107.5781856,
+            -6.913799
           ],
           [
-            107.5783539,
-            -6.9138332
+            107.5783508,
+            -6.913834
           ],
           [
             107.5783874,
@@ -1946,6 +1947,10 @@
             -6.9020693
           ],
           [
+            107.656256,
+            -6.9020825
+          ],
+          [
             107.6564574,
             -6.9021108
           ],
@@ -1982,8 +1987,8 @@
             -6.9021302
           ],
           [
-            107.6571681,
-            -6.9021368
+            107.6573072,
+            -6.9021408
           ]
         ]
       },
@@ -2433,19 +2438,24 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.6571681,
-            -6.9021368
+            107.6573116,
+            -6.9022128
           ],
           [
-            107.6571633,
-            -6.9022188
+            107.6568007,
+            -6.9022123
           ]
         ]
       },
       "properties": {
-        "id": 817439225,
-        "foot": "no",
-        "highway": "service",
+        "id": 817439226,
+        "avgspeed": "30",
+        "highway": "trunk",
+        "lanes": "2",
+        "name": "Jalan Jenderal Ahmad Yani",
+        "name:en": "Ahmad Yani Avenue",
+        "name:etymology:wikidata": "Q2992817",
+        "name:etymology:wikipedia": "id:Ahmad Yani",
         "oneway": "yes"
       }
     },
@@ -2721,28 +2731,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.6571633,
-            -6.9022188
-          ],
-          [
-            107.6571624,
-            -6.902364
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1111108404,
-        "access": "destination",
-        "highway": "service",
-        "oneway": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             107.5824997,
             -6.9148158
           ],
@@ -2826,56 +2814,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.6569974,
-            -6.9026679
-          ],
-          [
-            107.6569937,
-            -6.9025585
-          ],
-          [
-            107.6569923,
-            -6.9025177
-          ],
-          [
-            107.656991,
-            -6.9024786
-          ],
-          [
-            107.65699,
-            -6.9024476
-          ],
-          [
-            107.6569888,
-            -6.9024145
-          ],
-          [
-            107.6569876,
-            -6.9023784
-          ],
-          [
-            107.6569863,
-            -6.90234
-          ],
-          [
-            107.6569854,
-            -6.9023139
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1149915784,
-        "access": "destination",
-        "highway": "service",
-        "oneway": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             107.6300393,
             -6.9157014
           ],
@@ -2901,32 +2839,6 @@
         "parking:both": "no",
         "ref": "378",
         "surface": "asphalt"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            107.6569854,
-            -6.9023139
-          ],
-          [
-            107.6565637,
-            -6.902329
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1193893098,
-        "access": "destination",
-        "bicycle": "use_sidepath",
-        "bus": "yes",
-        "foot": "use_sidepath",
-        "highway": "service",
-        "minibus": "yes",
-        "oneway": "yes"
       }
     },
     {
@@ -3309,44 +3221,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.6571624,
-            -6.902364
-          ],
-          [
-            107.6571697,
-            -6.9025471
-          ],
-          [
-            107.6570986,
-            -6.9026609
-          ],
-          [
-            107.6569974,
-            -6.9026679
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1263079214,
-        "access": "destination",
-        "bus": "yes",
-        "foot": "use_sidepath",
-        "highway": "service",
-        "minibus": "yes",
-        "motorcar": "yes",
-        "motorcycle": "yes",
-        "oneway": "yes",
-        "share_taxi": "yes",
-        "taxi": "yes",
-        "tourist_bus": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             107.5982729,
             -6.9163191
           ],
@@ -3514,6 +3388,7 @@
         "lanes": "3",
         "name": "Jalan Rajawali Timur",
         "oneway": "yes",
+        "sidewalk:both": "separate",
         "turn:lanes": "left|through|through;right"
       }
     },
@@ -3625,6 +3500,26 @@
         "surface": "asphalt",
         "turn:lanes": "slight_left|slight_left|slight_right|slight_right",
         "width": "8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.6573072,
+            -6.9021408
+          ],
+          [
+            107.6573116,
+            -6.9022128
+          ]
+        ]
+      },
+      "properties": {
+        "id": 1561732258,
+        "highway": "trunk_link"
       }
     }
   ]

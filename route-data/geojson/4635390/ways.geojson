@@ -77,8 +77,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.6054273,
-            -6.9316877
+            107.6054303,
+            -6.9316776
           ],
           [
             107.6055016,
@@ -579,7 +579,7 @@
       "properties": {
         "id": 166336050,
         "avgspeed": "40",
-        "highway": "primary",
+        "highway": "secondary",
         "lanes": "2",
         "name": "Jalan Sadakeling",
         "oneway": "yes",
@@ -629,10 +629,6 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [
-            107.6562379,
-            -6.9021633
-          ],
           [
             107.6561678,
             -6.9021519
@@ -941,24 +937,20 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.6054273,
-            -6.9316877
+            107.6054303,
+            -6.9316776
           ],
           [
             107.6059974,
-            -6.9317627
+            -6.9317507
           ],
           [
-            107.6060299,
-            -6.9317669
+            107.6060306,
+            -6.9317556
           ],
           [
-            107.6064523,
-            -6.9318239
-          ],
-          [
-            107.606653,
-            -6.9318519
+            107.6062271,
+            -6.9317774
           ]
         ]
       },
@@ -2522,7 +2514,7 @@
         "avgspeed": "40",
         "bicycle": "yes",
         "foot": "yes",
-        "highway": "primary",
+        "highway": "secondary",
         "lanes": "2",
         "name": "Jalan Buah Batu",
         "oneway": "yes",
@@ -3093,7 +3085,7 @@
         "avgspeed": "40",
         "bicycle": "yes",
         "foot": "yes",
-        "highway": "primary",
+        "highway": "secondary",
         "lanes": "2",
         "name": "Jalan Buah Batu",
         "oneway": "yes",
@@ -4009,7 +4001,7 @@
         "avgspeed": "40",
         "bicycle": "yes",
         "foot": "yes",
-        "highway": "primary",
+        "highway": "secondary",
         "lanes": "2",
         "name": "Jalan Sadakeling",
         "oneway": "yes",
@@ -4363,16 +4355,16 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.6562486,
-            -6.9024172
+            107.6561804,
+            -6.9024594
           ],
           [
-            107.6562434,
-            -6.9023005
+            107.6561673,
+            -6.9021969
           ],
           [
-            107.6562379,
-            -6.9021633
+            107.6561678,
+            -6.9021519
           ]
         ]
       },
@@ -5597,12 +5589,12 @@
             -6.9327947
           ],
           [
-            107.6066451,
-            -6.9319531
+            107.6066507,
+            -6.931956
           ],
           [
-            107.606653,
-            -6.9318519
+            107.6066596,
+            -6.9318341
           ]
         ]
       },
@@ -5722,6 +5714,54 @@
         "surface": "asphalt",
         "turn:lanes": "slight_left|slight_left|slight_right|slight_right",
         "width": "8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.6066596,
+            -6.9318341
+          ],
+          [
+            107.6066393,
+            -6.9318351
+          ],
+          [
+            107.606602,
+            -6.9318431
+          ],
+          [
+            107.6065712,
+            -6.9318469
+          ],
+          [
+            107.6063202,
+            -6.9318138
+          ],
+          [
+            107.6062685,
+            -6.9317972
+          ],
+          [
+            107.6062271,
+            -6.9317774
+          ]
+        ]
+      },
+      "properties": {
+        "id": 1593010170,
+        "avgspeed": "25",
+        "highway": "secondary",
+        "lanes": "2",
+        "name": "Jalan Ibu Inggit Ganarsih",
+        "old_name": "Jalan Ciateul",
+        "oneway": "yes",
+        "ref": "4097",
+        "reg_ref": "22-10-4097",
+        "surface": "asphalt"
       }
     }
   ]

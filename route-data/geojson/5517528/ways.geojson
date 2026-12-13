@@ -56,6 +56,7 @@
         "lanes": "3",
         "name": "Jalan Rajawali Timur",
         "oneway": "yes",
+        "sidewalk:both": "separate",
         "turn:lanes": "left|through|through;right"
       }
     },
@@ -458,7 +459,7 @@
             -6.9271889
           ],
           [
-            107.6036918,
+            107.6036821,
             -6.9271992
           ]
         ]
@@ -480,15 +481,15 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.6036918,
+            107.6036821,
             -6.9271992
           ],
           [
-            107.6036329,
-            -6.9280445
+            107.6036214,
+            -6.9280454
           ],
           [
-            107.6035899,
+            107.6035864,
             -6.9285343
           ],
           [
@@ -537,6 +538,7 @@
         "name:etymology:wikidata": "Q7108909",
         "name:etymology:wikipedia": "id:Oto Iskandar di Nata",
         "oneway": "yes",
+        "sidewalk:both": "separate",
         "surface": "asphalt"
       }
     },
@@ -546,11 +548,11 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.6032271,
+            107.6032179,
             -6.9338577
           ],
           [
-            107.603223,
+            107.6032168,
             -6.9339734
           ],
           [
@@ -589,15 +591,19 @@
             -6.9326292
           ],
           [
-            107.603267,
-            -6.9332705
+            107.6032516,
+            -6.933269
           ],
           [
-            107.6032353,
+            107.6032319,
+            -6.9334958
+          ],
+          [
+            107.6032214,
             -6.9337195
           ],
           [
-            107.6032271,
+            107.6032179,
             -6.9338577
           ]
         ]
@@ -610,6 +616,7 @@
         "name:etymology:wikidata": "Q7108909",
         "name:etymology:wikipedia": "id:Oto Iskandar di Nata",
         "oneway": "yes",
+        "sidewalk:both": "separate",
         "surface": "asphalt"
       }
     },
@@ -2576,11 +2583,11 @@
             -6.9267271
           ],
           [
-            107.5976669,
-            -6.9266732
+            107.5976508,
+            -6.9266699
           ],
           [
-            107.5969993,
+            107.5970241,
             -6.9266036
           ],
           [
@@ -2623,6 +2630,10 @@
           [
             107.6249026,
             -6.9494354
+          ],
+          [
+            107.6250006,
+            -6.9494403
           ],
           [
             107.625063,
@@ -4949,6 +4960,7 @@
         "lanes": "3",
         "name": "Jalan Rajawali Timur",
         "oneway": "yes",
+        "sidewalk:both": "separate",
         "turn:lanes": "left|through|through;right"
       }
     },
@@ -5139,7 +5151,7 @@
         "name": "Jalan Jendral Sudirman",
         "name:etymology:wikidata": "Q2367329",
         "name:etymology:wikipedia": "id:Soedirman",
-        "oneway": "yes",
+        "oneway": "no",
         "surface": "asphalt"
       }
     }

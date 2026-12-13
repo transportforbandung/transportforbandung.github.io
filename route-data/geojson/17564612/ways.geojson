@@ -647,10 +647,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.6562379,
-            -6.9021633
-          ],
-          [
             107.6561678,
             -6.9021519
           ],
@@ -832,6 +828,33 @@
         "smoothness": "good",
         "surface": "asphalt",
         "turn:lanes": "left;through|through;right;reverse"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.6568007,
+            -6.9022123
+          ],
+          [
+            107.6566577,
+            -6.9022086
+          ]
+        ]
+      },
+      "properties": {
+        "id": 318100676,
+        "avgspeed": "30",
+        "highway": "trunk",
+        "lanes": "2",
+        "name": "Jalan Jenderal Ahmad Yani",
+        "name:en": "Ahmad Yani Avenue",
+        "name:etymology:wikidata": "Q317291",
+        "name:etymology:wikipedia": "id:Abdul Haris Nasution",
+        "oneway": "yes"
       }
     },
     {
@@ -2354,6 +2377,39 @@
         "type": "LineString",
         "coordinates": [
           [
+            107.6566577,
+            -6.9022086
+          ],
+          [
+            107.6564265,
+            -6.9021902
+          ],
+          [
+            107.6563227,
+            -6.9021785
+          ]
+        ]
+      },
+      "properties": {
+        "id": 1151221555,
+        "avgspeed": "30",
+        "destination:lanes": "Cicadas|Padasuka;Cikutra",
+        "highway": "trunk",
+        "lanes": "2",
+        "name": "Jalan Jenderal Ahmad Yani",
+        "name:en": "Ahmad Yani Avenue",
+        "name:etymology:wikidata": "Q2992817",
+        "name:etymology:wikipedia": "id:Ahmad Yani",
+        "oneway": "yes",
+        "turn:lanes": "slight_left|through"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             107.6557174,
             -6.902134
           ],
@@ -2380,28 +2436,6 @@
         "name": "Jalan Jenderal Ahmad Yani",
         "oneway": "yes",
         "turn:lanes": "through|through"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            107.6563322,
-            -6.9022588
-          ],
-          [
-            107.6563227,
-            -6.9021785
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1193893094,
-        "access": "destination",
-        "highway": "service",
-        "oneway": "yes"
       }
     },
     {
@@ -2571,8 +2605,16 @@
             -6.9021785
           ],
           [
-            107.6562379,
-            -6.9021633
+            107.6562496,
+            -6.9021649
+          ],
+          [
+            107.6562386,
+            -6.9021628
+          ],
+          [
+            107.6561678,
+            -6.9021519
           ]
         ]
       },
@@ -2795,62 +2837,6 @@
         "name": "Jalan PH. H. Mustofa",
         "turn:lanes:backward": "left;through|through",
         "turn:lanes:forward": "left;through|through;right"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            107.6563498,
-            -6.9023352
-          ],
-          [
-            107.6563322,
-            -6.9022588
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1263079215,
-        "access": "destination",
-        "bus": "yes",
-        "foot": "use_sidepath",
-        "highway": "service",
-        "minibus": "yes",
-        "motorcar": "yes",
-        "motorcycle": "yes",
-        "oneway": "yes",
-        "share_taxi": "yes",
-        "taxi": "yes",
-        "tourist_bus": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            107.6565637,
-            -6.902329
-          ],
-          [
-            107.6563498,
-            -6.9023352
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1263079216,
-        "access": "destination",
-        "bicycle": "use_sidepath",
-        "bus": "yes",
-        "foot": "use_sidepath",
-        "highway": "service",
-        "minibus": "yes",
-        "oneway": "yes"
       }
     },
     {

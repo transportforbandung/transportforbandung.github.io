@@ -1731,12 +1731,12 @@
             -6.8797098
           ],
           [
-            107.5398213,
-            -6.8791946
+            107.53984,
+            -6.8791969
           ],
           [
-            107.5398287,
-            -6.8791606
+            107.5398532,
+            -6.8791467
           ]
         ]
       },
@@ -1756,24 +1756,28 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.5398287,
-            -6.8791606
+            107.5398532,
+            -6.8791467
           ],
           [
-            107.5397533,
-            -6.8791348
+            107.5398095,
+            -6.879133
           ],
           [
-            107.5395016,
-            -6.8790697
+            107.5397521,
+            -6.8791151
           ],
           [
-            107.5391401,
-            -6.8789747
+            107.5395051,
+            -6.8790558
           ],
           [
-            107.5391126,
-            -6.8789597
+            107.5391448,
+            -6.8789631
+          ],
+          [
+            107.5391138,
+            -6.8789516
           ],
           [
             107.5390937,
@@ -3494,18 +3498,6 @@
           [
             107.571384,
             -6.9144417
-          ],
-          [
-            107.5710851,
-            -6.913941
-          ],
-          [
-            107.5709375,
-            -6.9136862
-          ],
-          [
-            107.5708773,
-            -6.9135594
           ]
         ]
       },
@@ -6842,6 +6834,84 @@
         "ref": "19",
         "sidewalk": "left",
         "surface": "asphalt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5710851,
+            -6.913941
+          ],
+          [
+            107.5709375,
+            -6.9136862
+          ]
+        ]
+      },
+      "properties": {
+        "id": 1592370864,
+        "highway": "trunk",
+        "lanes": "2",
+        "name": "Jalan Jendral Sudirman",
+        "name:etymology:wikidata": "Q2367329",
+        "name:etymology:wikipedia": "id:Soedirman",
+        "oneway": "yes",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5709375,
+            -6.9136862
+          ],
+          [
+            107.5708773,
+            -6.9135594
+          ]
+        ]
+      },
+      "properties": {
+        "id": 1592370865,
+        "highway": "trunk",
+        "lanes": "2",
+        "name": "Jalan Jendral Sudirman",
+        "name:etymology:wikidata": "Q2367329",
+        "name:etymology:wikipedia": "id:Soedirman",
+        "oneway": "yes",
+        "ref": "11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.571384,
+            -6.9144417
+          ],
+          [
+            107.5710851,
+            -6.913941
+          ]
+        ]
+      },
+      "properties": {
+        "id": 1592370866,
+        "highway": "trunk",
+        "lanes": "2",
+        "name": "Jalan Jendral Sudirman",
+        "name:etymology:wikidata": "Q2367329",
+        "name:etymology:wikipedia": "id:Soedirman",
+        "oneway": "yes",
+        "ref": "11"
       }
     }
   ]
