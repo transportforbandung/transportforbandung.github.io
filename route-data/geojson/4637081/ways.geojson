@@ -2621,56 +2621,19 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.6572534,
-            -6.9022149
+            107.6573726,
+            -6.9029225
           ],
           [
-            107.657269,
-            -6.9022844
-          ],
-          [
-            107.6572735,
-            -6.9023547
-          ],
-          [
-            107.6572781,
-            -6.9023809
-          ],
-          [
-            107.6572814,
-            -6.9024322
-          ],
-          [
-            107.6572943,
-            -6.9027453
-          ],
-          [
-            107.6572785,
-            -6.9027776
-          ],
-          [
-            107.6572637,
-            -6.9027902
-          ],
-          [
-            107.6572377,
-            -6.9027953
-          ],
-          [
-            107.6562671,
-            -6.9028353
-          ],
-          [
-            107.6562486,
-            -6.9024172
+            107.6562126,
+            -6.9029703
           ]
         ]
       },
       "properties": {
         "id": 558964691,
         "highway": "service",
-        "motor_vehicle": "destination",
-        "oneway": "yes"
+        "motor_vehicle": "destination"
       }
     },
     {
@@ -2685,6 +2648,10 @@
           [
             107.6561617,
             -6.9020693
+          ],
+          [
+            107.656256,
+            -6.9020825
           ],
           [
             107.6564574,
@@ -2723,8 +2690,8 @@
             -6.9021302
           ],
           [
-            107.6571681,
-            -6.9021368
+            107.6573072,
+            -6.9021408
           ]
         ]
       },
@@ -4160,27 +4127,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.6571681,
-            -6.9021368
-          ],
-          [
-            107.6572534,
-            -6.9022149
-          ]
-        ]
-      },
-      "properties": {
-        "id": 1279015054,
-        "highway": "service",
-        "oneway": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             107.6193483,
             -6.8994321
           ],
@@ -4767,6 +4713,26 @@
         "type": "LineString",
         "coordinates": [
           [
+            107.6573072,
+            -6.9021408
+          ],
+          [
+            107.6573116,
+            -6.9022128
+          ]
+        ]
+      },
+      "properties": {
+        "id": 1561732258,
+        "highway": "trunk_link"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             107.5948881,
             -6.8593626
           ],
@@ -4808,6 +4774,58 @@
         "short_name": "Jalan Dr. Setiabudhi",
         "smoothness": "excellent",
         "surface": "asphalt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.6573116,
+            -6.9022128
+          ],
+          [
+            107.6573686,
+            -6.9028759
+          ],
+          [
+            107.6573726,
+            -6.9029225
+          ]
+        ]
+      },
+      "properties": {
+        "id": 1592379828,
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "Jalan Antapani",
+        "oneway": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.6562126,
+            -6.9029703
+          ],
+          [
+            107.6561804,
+            -6.9024594
+          ]
+        ]
+      },
+      "properties": {
+        "id": 1592379829,
+        "highway": "service",
+        "motor_vehicle": "destination",
+        "oneway": "yes"
       }
     }
   ]
