@@ -39,4 +39,23 @@ loadComponent('/module/header.html', 'header', () => {
   });
 });
 
-loadComponent('/module/footer.html', 'footer');
+// Copyright year: the year of the last route data update (route-data/update-report.json,
+// written by the weekly workflow), in Jakarta time. The year in footer.html stays if the
+// report can't be read or has no valid date.
+async function showCopyrightYear() {
+  const el = document.getElementById('copyright-year');
+  if (!el) return;
+  try {
+    const response = await fetch('/route-data/update-report.json', { cache: 'no-cache' });
+    if (!response.ok) return;
+    const { finishedAt } = await response.json();
+    const date = new Date(finishedAt);
+    if (Number.isNaN(date.getTime())) return;
+    const year = new Intl.DateTimeFormat('en', { year: 'numeric', timeZone: 'Asia/Jakarta' }).format(date);
+    if (/^\d{4}$/.test(year)) el.textContent = year;
+  } catch (error) {
+    console.warn('Could not read update report for the copyright year:', error);
+  }
+}
+
+loadComponent('/module/footer.html', 'footer', showCopyrightYear);

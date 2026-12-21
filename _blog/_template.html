@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<!-- Built from _blog/{{slug}}.md by action-scripts/build-blog.mjs. Edit the .md file, not this page. -->
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <meta name="description" content="{{description}}">
+    <meta name="author" content="{{author}}">
+    <meta name="keywords" content="{{keywords}}">
+    <meta property="article:published_time" content="{{date}}">
+    <link rel="canonical" href="{{url}}">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Transport for Bandung">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:url" content="{{url}}">
+    <meta property="og:title" content="{{title}}">
+    <meta property="og:description" content="{{description}}">
+    <meta property="og:image" content="{{imageUrl}}">
+    <meta property="og:image:alt" content="{{imageAlt}}">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@tf_bandung">
+    <meta name="twitter:title" content="{{title}}">
+    <meta name="twitter:description" content="{{description}}">
+    <meta name="twitter:image" content="{{imageUrl}}">
+    <meta name="twitter:image:alt" content="{{imageAlt}}">
+
+    <link rel="icon" href="/assets/TfB-logo-green-white-background.svg">
+    <meta name="theme-color" content="#00A64F">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/CSS/tfb.css">
+    <link rel="stylesheet" href="/CSS/style.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MNSZN2RKR0"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-MNSZN2RKR0');
+    </script>
+    <script type="application/ld+json">{{{jsonLd}}}</script>
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <div class="container blog-1">
+        <article class="post">
+            <nav class="page-map text-muted" aria-label="Breadcrumb">
+                <a href="/">Beranda</a>
+                <span class="page-map-separator" aria-hidden="true"></span>
+                <a href="/blog">Blog</a>
+                <span class="page-map-separator" aria-hidden="true"></span>
+                <b aria-current="page">{{title}}</b>
+            </nav>
+            <h1 class="mb-3">{{title}}</h1>
+            <p class="text-muted">{{author}} • <time datetime="{{date}}">{{dateText}}</time></p>
+{{{lead}}}
+            <div class="post-body">
+{{{body}}}
+            </div>
+            <hr>
+            <div class="share-buttons">
+                <p class="share-text">Bagikan artikel ini:</p>
+                <div class="social-icons">
+                    <a id="share-facebook" target="_blank" aria-label="Bagikan ke Facebook">
+                        <img src="/assets/facebook-black-icon.svg" alt="">
+                    </a>
+                    <a id="share-twitter" target="_blank" aria-label="Bagikan ke X/Twitter">
+                        <img src="/assets/x-black-icon.svg" alt="">
+                    </a>
+                    <a id="share-linkedin" target="_blank" aria-label="Bagikan ke LinkedIn">
+                        <img src="/assets/linkedin-black-icon.svg" alt="">
+                    </a>
+                    <a id="share-whatsapp" target="_blank" aria-label="Bagikan ke WhatsApp">
+                        <img src="/assets/whatsapp-black-icon.svg" alt="">
+                    </a>
+                </div>
+            </div>
+        </article>
+    </div>
+
+    <div id="footer"></div>
+    <script src="/module/fetch-script.js" defer></script>
+    <script src="/module/main.js" defer></script>
+    <script src="/module/share-blog.js" defer></script>
+</body>
+
+</html>

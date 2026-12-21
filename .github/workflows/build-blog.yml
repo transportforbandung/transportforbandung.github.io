@@ -1,0 +1,40 @@
+name: Build Blog
+
+# Turns _blog/*.md into blog/*.html, the /blog list (data/content.json)
+# and the blog entries in sitemap.xml, then commits the result.
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '_blog/**'
+      - 'action-scripts/build-blog.mjs'
+
+permissions:
+  contents: write
+
+jobs:
+  build-blog:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Build blog
+        run: npm run build:blog
+
+      - name: Commit and push changes
+        run: |
+          git config --global user.name "GitHub Actions"
+          git config --global user.email "actions@github.com"
+          git add blog data/content.json sitemap.xml
+          git commit -m "Automated update: Built blog from _blog" || echo "No changes to commit"
+          git push

@@ -1,0 +1,12 @@
+{
+  "name": "transportforbandung-site",
+  "private": true,
+  "description": "Build tools for transportforbandung.org. The site itself is static HTML.",
+  "scripts": {
+    "build:blog": "node action-scripts/build-blog.mjs"
+  },
+  "devDependencies": {
+    "gray-matter": "4.0.3",
+    "marked": "18.4.2"
+  }
+}

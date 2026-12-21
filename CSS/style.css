@@ -216,7 +216,7 @@ p {
 
 .count-container {
     width: 100%;
-    max-width: 400;
+    max-width: 400px;
     margin: 25px auto;
 }
 
@@ -429,6 +429,7 @@ p {
     gap: 15px;
     justify-content: flex-start;
     align-items: center;
+    margin-top: 1.5rem;
 }
 
 .mini-hero-content .button-white {
@@ -462,9 +463,11 @@ p {
 .mini-hero-content .dropdown-content {
     display: none;
     position: absolute;
-    background-color: #f9f9f9;
+    background-color: #FFFFFF;
     min-width: 160px;
-    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 15px;
+    overflow: hidden;
     z-index: 1;
 }
 
@@ -483,6 +486,57 @@ p {
     display: block;
 }
 
+/* Old map editions, one row per year */
+.mini-hero-content .version-list {
+    min-width: 300px;
+    padding: 8px 0;
+    font-size: 15px; /* fixed: the base font shrinks to 12px on phones */
+}
+
+/* Year on the left, its months wrapping in their own column */
+.version-year {
+    display: grid;
+    grid-template-columns: 3.25em 1fr;
+    align-items: baseline;
+    padding: 6px 16px;
+}
+
+.version-year b {
+    color: #00152B;
+}
+
+.version-months {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 12px;
+}
+
+.mini-hero-content .version-year a {
+    display: inline;
+    padding: 0;
+    color: #00592a;
+    font-weight: 500;
+}
+
+.mini-hero-content .version-year a:hover,
+.mini-hero-content .version-year a:focus-visible {
+    background: none;
+    text-decoration: underline !important;
+}
+
+/* "Versi Sebelumnya" is a <details>, so it also opens by tap and keyboard */
+details.dropdown > summary {
+    list-style: none;
+}
+
+details.dropdown > summary::-webkit-details-marker {
+    display: none;
+}
+
+details.dropdown[open] .dropdown-content {
+    display: block;
+}
+
 /* Collapsible bar */
 .collapsible {
     width: 100%;
@@ -490,9 +544,20 @@ p {
     margin-bottom: 10px;
 }
 
+.collapsible-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
 .collapsible-bar {
+    /* used on <button>: full width, no browser button look */
+    width: 100%;
+    border: 0;
+    color: inherit;
+    font: inherit;
+    text-align: left;
     background-color: white;
-    padding: 10px 1rem 10px 1rem;
+    padding: 14px 20px;
     cursor: pointer;
     display: flex;
     justify-content: space-between;
@@ -516,10 +581,22 @@ p {
 .collapsible-content.open {
     max-height: 2000px;
     border-radius: 0 0 15px 15px;
-    padding: 2rem 0;
+    padding: 1.25rem 0;
 }
 
+/* Rows split across several .icon-grid blocks get the same spacing as rows inside one */
+.collapsible-content .icon-grid + .icon-grid {
+    margin-top: 20px;
+}
+
+/* Same chevron as the map sidebar categories (.accordion-button in tfb.css) */
 .collapsible-bar-arrow {
+    flex-shrink: 0;
+    width: 1.25rem;
+    height: 1.25rem;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23212529' stroke-linecap='round' stroke-linejoin='round'%3e%3cpath d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-size: 1.25rem;
     transition: transform 0.3s ease;
 }
 
@@ -586,6 +663,32 @@ p {
     margin: 0 auto;
     font-weight: 500;
     text-align: center
+}
+
+/* Metro Jabar Trans route icons (peta.html) */
+.route-icon-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.route-icon-item:hover {
+    transform: translateY(-5px);
+}
+
+.route-icon-item img {
+    width: 60px;
+    object-fit: contain;
+}
+
+.route-icon-item p,
+.icon-caption-wide {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.4;
+    text-align: center;
 }
 
 .icon-caption-wide {
@@ -894,6 +997,10 @@ tr:hover {
     font-size: 24px;
     cursor: pointer;
     color: #333;
+    /* it is a <button>: drop the browser's button look */
+    padding: 0;
+    border: 0;
+    background: none;
 }
 
 .popup-close-button:hover {
@@ -935,6 +1042,117 @@ tr:hover {
     color: #333;
 }
 
+/* Tentang Kami: coloured bands, section headings, contact list, lists from data/content.json */
+.section-heading {
+    font-size: 2rem;
+}
+
+.band-blue {
+    background-color: #00568E;
+}
+
+.band-green {
+    background-color: #00A64F;
+}
+
+.band-yellow {
+    background-color: #FFCA0A;
+}
+
+.band-blue,
+.band-blue h2,
+.band-blue p,
+.band-green,
+.band-green h2,
+.band-green p {
+    color: #FFFFFF;
+}
+
+.band-yellow,
+.band-yellow h2,
+.band-yellow p {
+    color: #000000;
+}
+
+/* The Telegram card is white inside the blue band */
+.band-blue .telegram-button p {
+    color: #333333;
+}
+
+.action-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 280px;
+    height: 65px;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.contact-item img {
+    width: 16px;
+}
+
+.contact-item p {
+    margin: 0;
+}
+
+.logo-grid {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    max-width: 725px;
+    margin: 0 auto;
+}
+
+.logo-grid img {
+    width: 100px;
+    height: auto;
+    object-fit: contain;
+}
+
+.card-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card-container .card-title {
+    margin-top: 0;
+    font-size: 1.6rem;
+    color: #FFFFFF;
+}
+
+.card-container .card-meta {
+    margin-bottom: 0.6rem;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.card-container .clickable-card p {
+    color: #FFFFFF;
+}
+
+.card-container .button-white {
+    margin-top: 1.2rem;
+}
+
+.logo-grid[aria-busy="true"] {
+    min-height: 500px;
+}
+
+.card-container[aria-busy="true"] {
+    min-height: 1000px;
+}
+
 /* Blog */
 .blog-1 {
     margin: 3rem auto !important;
@@ -944,6 +1162,38 @@ tr:hover {
 .img-blog {
     width: 100%;
     margin-top: 15px;
+}
+
+/* Blog posts built from _blog/*.md (action-scripts/build-blog.mjs) */
+.post-figure {
+    margin: 0 0 1rem;
+}
+
+.post-figure figcaption {
+    margin-top: 0.5rem;
+    line-height: 1.5;
+}
+
+.post-lead {
+    font-size: 1rem;
+}
+
+/* List items read like paragraphs */
+.post-body li {
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #00152B;
+}
+
+/* Links in the text: the site resets all links to plain text */
+.post-body a {
+    color: #00592a;
+    text-decoration: underline !important;
+}
+
+.post-figure figcaption a {
+    color: inherit;
 }
 
 .author-section {
@@ -1018,65 +1268,115 @@ tr:hover {
     height: 24px;
 }
 
-.blog-preview-container {
-    display: flex;
-    flex-direction: row;
-    margin: 30px 0;
-    gap: 15px;
-    padding: 20px;
-    justify-content: center;
+/* Page hero: green band with breadcrumb, title and intro (blog index) */
+.page-hero {
+    background-color: #00A64F;
 }
 
-.blog-preview {
-    width: 100%;
-    height: 515px;
-    border: 1px solid #e0e0e0;
-    border-radius: 4px;
-    overflow: hidden;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    background: #fff;
-    font-family: Arial, sans-serif;
-    text-align: left;
+.page-hero .wide-content,
+.page-hero .centered-content {
+    min-height: 0;
+    padding-top: 30px;
+    padding-bottom: 30px;
 }
 
-/* Article image */
-.blog-preview-image {
-    width: 100%;
-    height: 170px;
-    object-fit: cover;
+.page-hero h1,
+.page-hero p {
+    color: #FFFFFF;
+}
+
+.page-hero h1 {
+    margin-top: 0;
+}
+
+.page-hero-logo {
     display: block;
+    width: 300px;
+    max-width: 100%;
+    margin: 1rem 0;
 }
 
-/* Publish date */
-.blog-preview-publish-date {
-    font-size: 12px;
-    color: #666;
-    margin: 15px;
+.page-hero .page-map,
+.page-hero .page-map a {
+    color: rgba(255, 255, 255, 0.8);
 }
 
-/* Content preview */
-.blog-content-preview {
-    padding: 0 15px;
+.page-hero .page-map a:hover {
+    color: #FFFFFF;
 }
 
-/* Article title */
-.blog-title-preview {
-    font-size: 18px;
-    margin: 0 0 10px;
-    color: #333;
+.page-map-separator {
+    width: 1em;
+    height: 1em;
+    background-color: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3e%3cpath d='M10.707 17.707 16.414 12l-5.707-5.707-1.414 1.414L13.586 12l-4.293 4.293z'/%3e%3c/svg%3e") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3e%3cpath d='M10.707 17.707 16.414 12l-5.707-5.707-1.414 1.414L13.586 12l-4.293 4.293z'/%3e%3c/svg%3e") center / contain no-repeat;
 }
 
-/* Article excerpt */
-.blog-article-excerpt {
-    font-size: 14px;
-    color: #555;
-    margin: 0 0 15px;
+/* Cards built by module/content.js "card-list" (blog list) */
+.content-card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.content-card-grid[aria-busy="true"] {
+    min-height: 400px;
+}
+
+.content-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease;
+}
+
+.content-card:hover {
+    transform: translateY(-5px);
+}
+
+.content-card:focus-visible {
+    outline: 3px solid #00A64F;
+    outline-offset: 3px;
+}
+
+.content-card-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.content-card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 16px 20px 20px;
+}
+
+.content-card-date {
+    font-size: 0.9rem;
+    color: rgba(0, 21, 43, 0.75);
+}
+
+.content-card-title {
+    margin: 0;
+    font-size: 1.25rem;
+    line-height: 1.4;
+}
+
+/* Long excerpts stop after four lines */
+.content-card-text {
+    display: -webkit-box;
+    margin: 0;
+    overflow: hidden;
+    font-size: 1rem;
     line-height: 1.5;
-}
-
-/* Hover effect for the button */
-.blog-preview:hover {
-    background-color: #e6f6ed;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
 }
 
 /* Guide */
@@ -1110,6 +1410,17 @@ tr:hover {
     flex: 1;
 }
 
+.guide-preview-text h4 {
+    margin: 0 0 0.25rem;
+    font-size: 1.25rem;
+    line-height: 1.4;
+}
+
+.guide-preview-text p {
+    margin: 0 0 0.75rem;
+    font-size: 1.05rem;
+}
+
 /* Link */
 .guide-preview-link {
     font-size: 0.9rem;
@@ -1123,11 +1434,174 @@ tr:hover {
     color: #00A64F;
 }
 
+/* "SEGERA HADIR" placeholders are plain text, not links */
+span.guide-preview-link {
+    opacity: 0.7;
+}
+
+span.guide-preview-link:hover {
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
 .swiper-pagination {
     display: none;
 }
 
 /*Map*/
+/* Interactive map block: now its own section, so no extra padding */
+.map-section {
+    padding: 0;
+}
+
+/* Page bands (peta.html): the hero needs its own bottom space, and
+   "Peta Lainnya" sits on light green to separate it from the green sections */
+.hero-band {
+    padding-bottom: 40px;
+}
+
+/* Lists built from data/content.json (module/content.js) */
+.card-grid {
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    justify-items: center;
+}
+
+.card-grid .icon-caption-wide {
+    color: #000000;
+}
+
+/* Hold the space of the three bars while they load, so the page does not jump */
+[data-render="collapsible-groups"][aria-busy="true"] {
+    min-height: 200px;
+}
+
+.content-failed::after {
+    content: "Daftar gagal dimuat. Muat ulang halaman untuk mencoba lagi.";
+    display: block;
+    color: #FFFFFF;
+}
+
+.version-list.content-failed::after {
+    color: #00152B;
+}
+
+.map-section h3,
+#panduan h3 {
+    font-size: 1.4rem;
+}
+
+/* Interactive map on peta.html: the centrepiece, so taller than elsewhere */
+.map-section #map {
+    height: clamp(520px, 70vh, 760px);
+}
+
+/* Route list panel (module/osm-basemap.js): right side on desktop, bottom sheet on phones */
+.route-panel {
+    position: absolute;
+    z-index: 1000;
+    top: 60px;
+    right: 10px;
+    width: 380px;
+    max-height: calc(100% - 90px);
+    overflow: auto;
+    border-radius: 15px;
+    transform: translateX(calc(100% + 20px));
+    visibility: hidden;
+    transition: transform 0.3s ease, visibility 0s linear 0.3s;
+}
+
+.route-panel.is-open {
+    transform: none;
+    visibility: visible;
+    transition: transform 0.3s ease;
+}
+
+.route-panel-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    font-size: 1.1rem;
+}
+
+/* Route search, stays at the top while the list scrolls */
+.route-search {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    padding-bottom: 8px;
+    background-color: #FFFFFF;
+}
+
+.route-search input {
+    width: 100%;
+    padding: 8px 14px;
+    font-size: 14px;
+    border: 1px solid #dee2e6;
+    border-radius: 25px;
+}
+
+.route-search input:focus {
+    border-color: #00A64F;
+    outline: 0;
+    box-shadow: 0 0 0 0.25rem rgba(0, 166, 79, 0.25);
+}
+
+.route-search-empty {
+    margin: 8px 0 0;
+    font-size: 13px;
+    color: rgba(33, 37, 41, 0.75);
+}
+
+/* "Unduh Data": white card under the map */
+.data-card {
+    margin-top: 2rem;
+    padding: 24px;
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.data-card h3 {
+    margin-top: 0;
+}
+
+.data-card a {
+    color: #00592a;
+    font-weight: 600;
+}
+
+.data-card .button {
+    border: 0;
+}
+
+.data-card .data-card-date {
+    margin: 1rem 0 0;
+    font-size: 0.9rem;
+    color: rgba(0, 21, 43, 0.75);
+}
+
+/* Map sidebar: fixed px, like Leaflet's own controls, so it stays readable on phones */
+.sidebar-content {
+    font-size: 13px;
+}
+
+.sidebar-content .form-check-label {
+    font-size: 14px;
+}
+
+.sidebar-content .accordion-button {
+    font-size: 15px;
+}
+
+/* Small print under the route list in the map sidebar */
+.map-sidebar-note {
+    font-size: 12px;
+    color: rgba(33, 37, 41, 0.75);
+}
+
 .map-container {
     display: flex;
     width: 100%;
@@ -1401,9 +1875,9 @@ tr:hover {
 
 /* Route Categories & Scroll */
 .bus-stop-popup-enhanced .route-categories {
-    max-height: 220px;
+    max-height: 280px;
     overflow-y: auto;
-    padding: 10px 15px;
+    padding: 10px 4px 10px 15px;
 }
 
 .bus-stop-popup-enhanced .route-categories::-webkit-scrollbar {
@@ -2027,6 +2501,10 @@ textarea,
         justify-content: center;
     }
 
+    details.dropdown > summary {
+        text-align: center;
+    }
+
     .dropdown {
         display: flex;
         justify-content: center;
@@ -2077,6 +2555,39 @@ textarea,
 
     .wide-content {
         padding: 20px;
+    }
+
+    .map-section {
+        padding: 0;
+    }
+
+    /* Taller map so routes stay visible above the bottom sheet */
+    .map-section #map {
+        height: clamp(420px, 65vh, 560px);
+    }
+
+    .route-panel {
+        top: auto;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        width: auto;
+        max-height: min(340px, 55vh, 100%);
+        border-radius: 15px 15px 0 0;
+        transform: translateY(100%);
+    }
+
+    .data-card {
+        padding: 20px 16px;
+    }
+
+    .data-card .data-card-date {
+        font-size: 1.1rem;
+        text-align: center;
+    }
+
+    .hero-band {
+        padding-bottom: 20px;
     }
 
     .hero-content h1,
@@ -2193,6 +2704,31 @@ textarea,
         max-width: 90%;
     }
 
+    .logo-grid {
+        gap: 16px;
+    }
+
+    .logo-grid img {
+        width: 72px;
+    }
+
+    .page-hero .wide-content {
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    .content-card-date {
+        font-size: 1.1rem;
+    }
+
+    .content-card-title {
+        font-size: 1.5rem;
+    }
+
+    .content-card-text {
+        font-size: 1.2rem;
+    }
+
     .swiper {
         width: 100%;
         padding-bottom: 30px;
@@ -2244,9 +2780,62 @@ textarea,
     }
 
     .guide-preview-image {
-        width: 150px;
-        height: 150px;
-        margin: 2rem 0 2rem;
+        width: 96px;
+        height: 96px;
+        margin: 0.5rem 0 1rem;
+    }
+
+    /* The base font is 12px below 768px: bring this page's small text back up */
+    .guide-preview-text h4 {
+        font-size: 1.35rem;
+    }
+
+    .guide-preview-text p {
+        font-size: 1.2rem;
+    }
+
+    .guide-preview-link {
+        font-size: 1.1rem;
+    }
+
+    .collapsible-title {
+        font-size: 1.25rem;
+    }
+
+    .collapsible-bar {
+        padding: 12px 16px;
+    }
+
+    .route-icon-item p,
+    .icon-caption-wide {
+        font-size: 1.2rem;
+    }
+
+    .route-icon-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px 12px;
+    }
+
+    /* Map cards stack in one column here: less air between them */
+    .collapsible-content .icon-item {
+        padding: 8px 15px;
+    }
+
+    /* Guide slides centre their icon, so centre their text too */
+    .guide-preview-text {
+        text-align: center;
+    }
+
+    .alert {
+        font-size: 1.15rem;
+    }
+
+    .mini-hero-btn-flex .button-white {
+        font-size: 1.2rem;
+    }
+
+    .mini-hero-btn-flex {
+        margin-top: 1.25rem;
     }
 
     .map-container {
@@ -2292,9 +2881,16 @@ textarea,
         z-index: 10000;
     }
 
+    /* Leaflet sets the popup width inline, so it needs !important here */
     .enhanced-bus-stop-popup .leaflet-popup-content {
-        max-width: 85vw;
-        min-width: 80vw;
+        width: min(250px, calc(100vw - 110px)) !important;
+        min-width: 0;
+        max-width: none;
+    }
+
+    .bus-stop-popup-enhanced {
+        min-width: 0;
+        max-width: none;
     }
     
     .bus-stop-popup-enhanced .popup-header {
@@ -2310,7 +2906,7 @@ textarea,
     }
     
     .bus-stop-popup-enhanced .route-categories {
-        max-height: 200px;
+        max-height: 180px;
         padding: 8px 12px;
     }
     

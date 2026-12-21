@@ -1,0 +1,746 @@
+{
+  "about": "Site content lists. Each collection has items; an item may name a group. Item fields: title, href, date (YYYY-MM or YYYY-MM-DD), image {src, alt}, description, source (who published it), preview {src, alt} (opens in a popup instead of a new tab), hidden (true keeps an item out of lists, e.g. a draft). Newest first. module/content.js renders them.",
+  "collections": {
+    "peta-fdtb": {
+      "title": "Peta Transportasi Massal Cekungan Bandung",
+      "items": [
+        {
+          "title": "Peta FDTB November 2026",
+          "date": "2026-11",
+          "href": "/assets/peta/Peta_FDTB_November_2026.pdf"
+        },
+        {
+          "title": "Peta FDTB April 2026",
+          "date": "2026-04",
+          "href": "/assets/peta/Peta_FDTB_April_2026.pdf"
+        },
+        {
+          "title": "Peta FDTB Maret 2026",
+          "date": "2026-03",
+          "href": "/assets/peta/Peta_FDTB_Maret_2026.pdf"
+        },
+        {
+          "title": "Peta FDTB Februari 2026",
+          "date": "2026-02",
+          "href": "/assets/peta/Peta_FDTB_Februari_2026.pdf"
+        },
+        {
+          "title": "Peta FDTB Januari 2026",
+          "date": "2026-01",
+          "href": "/assets/peta/Peta_FDTB_Januari_2026.pdf"
+        },
+        {
+          "title": "Peta FDTB Juli 2025",
+          "date": "2025-07",
+          "href": "/assets/peta/Peta_FDTB_Juli_2025.pdf"
+        },
+        {
+          "title": "Peta FDTB Februari 2025",
+          "date": "2025-02",
+          "href": "/assets/peta/Peta_FDTB_Februari_2025.pdf"
+        },
+        {
+          "title": "Peta FDTB Januari 2025",
+          "date": "2025-01",
+          "href": "/assets/peta/Peta_FDTB_Januari_2025.pdf"
+        },
+        {
+          "title": "Peta FDTB November 2024",
+          "date": "2024-11",
+          "href": "/assets/peta/Peta_FDTB_November_2024.pdf"
+        },
+        {
+          "title": "Peta FDTB Maret 2024",
+          "date": "2024-03",
+          "href": "/assets/peta/Peta_FDTB_Maret_2024.pdf"
+        },
+        {
+          "title": "Peta FDTB Januari 2024",
+          "date": "2024-01",
+          "href": "/assets/peta/Peta_FDTB_Januari_2024.pdf"
+        },
+        {
+          "title": "Peta FDTB Oktober 2023",
+          "date": "2023-10",
+          "href": "/assets/peta/Peta_FDTB_Oktober_2023.pdf"
+        },
+        {
+          "title": "Peta FDTB September 2023",
+          "date": "2023-09",
+          "href": "/assets/peta/Peta_FDTB_September_2023.pdf"
+        },
+        {
+          "title": "Peta FDTB Agustus 2023",
+          "date": "2023-08",
+          "href": "/assets/peta/Peta_FDTB_Agustus_2023.pdf"
+        },
+        {
+          "title": "Peta FDTB April 2023",
+          "date": "2023-04",
+          "href": "/assets/peta/Peta_FDTB_April_2023.pdf"
+        },
+        {
+          "title": "Peta FDTB Januari 2023",
+          "date": "2023-01",
+          "href": "/assets/peta/Peta_FDTB_Januari_2023.pdf"
+        },
+        {
+          "title": "Peta FDTB September 2022",
+          "date": "2022-09",
+          "href": "/assets/peta/Peta_FDTB_September_2022.pdf"
+        },
+        {
+          "title": "Peta FDTB Maret 2021",
+          "date": "2021-03",
+          "href": "/assets/peta/Peta_FDTB_Maret_2021.pdf"
+        }
+      ]
+    },
+    "peta-lainnya": {
+      "title": "Peta Lainnya",
+      "groups": [
+        {
+          "id": "metro-jabar-trans",
+          "title": "Peta Rute Metro Jabar Trans",
+          "layout": "icon"
+        },
+        {
+          "id": "kampus",
+          "title": "Peta Transportasi Wilayah Kampus",
+          "layout": "card"
+        },
+        {
+          "id": "spesial",
+          "title": "Peta Spesial",
+          "layout": "card"
+        }
+      ],
+      "items": [
+        {
+          "group": "metro-jabar-trans",
+          "title": "Leuwipanjang - Soreang",
+          "image": {
+            "src": "/assets/route-icon/Route-Icon-1.svg",
+            "alt": "Ikon rute Metro Jabar Trans Koridor 1"
+          },
+          "preview": {
+            "src": "/assets/route/route-1.webp",
+            "alt": "Diagram rute Metro Jabar Trans Koridor 1"
+          }
+        },
+        {
+          "group": "metro-jabar-trans",
+          "title": "Kota Baru Parahyangan - Alun-alun Bandung",
+          "image": {
+            "src": "/assets/route-icon/Route-Icon-2.svg",
+            "alt": "Ikon rute Metro Jabar Trans Koridor 2"
+          },
+          "preview": {
+            "src": "/assets/route/route-2.webp",
+            "alt": "Diagram rute Metro Jabar Trans Koridor 2"
+          }
+        },
+        {
+          "group": "metro-jabar-trans",
+          "title": "Baleendah - BEC",
+          "image": {
+            "src": "/assets/route-icon/Route-Icon-3.svg",
+            "alt": "Ikon rute Metro Jabar Trans Koridor 3"
+          },
+          "preview": {
+            "src": "/assets/route/route-3.webp",
+            "alt": "Diagram rute Metro Jabar Trans Koridor 3"
+          }
+        },
+        {
+          "group": "metro-jabar-trans",
+          "title": "Leuwipanjang - Dago",
+          "image": {
+            "src": "/assets/route-icon/Route-Icon-4.svg",
+            "alt": "Ikon rute Metro Jabar Trans Koridor 4"
+          },
+          "preview": {
+            "src": "/assets/route/route-4.webp",
+            "alt": "Diagram rute Metro Jabar Trans Koridor 4"
+          }
+        },
+        {
+          "group": "metro-jabar-trans",
+          "title": "Dipatiukur - Jatinangor",
+          "image": {
+            "src": "/assets/route-icon/Route-Icon-5.svg",
+            "alt": "Ikon rute Metro Jabar Trans Koridor 5"
+          },
+          "preview": {
+            "src": "/assets/route/route-5.webp",
+            "alt": "Diagram rute Metro Jabar Trans Koridor 5"
+          }
+        },
+        {
+          "group": "metro-jabar-trans",
+          "title": "Leuwipanjang - Majalaya",
+          "image": {
+            "src": "/assets/route-icon/Route-Icon-6.svg",
+            "alt": "Ikon rute Metro Jabar Trans Koridor 6"
+          },
+          "preview": {
+            "src": "/assets/route/route-6.webp",
+            "alt": "Diagram rute Metro Jabar Trans Koridor 6"
+          }
+        },
+        {
+          "group": "metro-jabar-trans",
+          "title": "Simpang Soetta Kiaracondong - Pasar Baru ABC",
+          "image": {
+            "src": "/assets/route-icon/Route-Icon-FD1.svg",
+            "alt": "Ikon rute Metro Jabar Trans Feeder 1"
+          },
+          "preview": {
+            "src": "/assets/route/route-fd1.webp",
+            "alt": "Diagram rute Metro Jabar Trans Feeder 1"
+          }
+        },
+        {
+          "group": "metro-jabar-trans",
+          "title": "Cicadas - Elang",
+          "image": {
+            "src": "/assets/route-icon/Route-Icon-FD2.svg",
+            "alt": "Ikon rute Metro Jabar Trans Feeder 2"
+          },
+          "preview": {
+            "src": "/assets/route/route-fd2.webp",
+            "alt": "Diagram rute Metro Jabar Trans Feeder 2"
+          }
+        },
+        {
+          "group": "kampus",
+          "title": "Peta Transportasi Kampus - Wilayah Dago",
+          "href": "/assets/peta/Peta_Transportasi_Kampus_Dago.pdf",
+          "image": {
+            "src": "/assets/peta-dago-snippet.webp",
+            "alt": "Cuplikan peta transportasi umum wilayah Dago"
+          }
+        },
+        {
+          "group": "kampus",
+          "title": "Peta Transportasi Kampus - Wilayah Jatinangor",
+          "href": "/assets/peta/Peta_Transportasi_Kampus_Jatinangor_2026.pdf",
+          "image": {
+            "src": "/assets/peta-jatinangor-snippet.webp",
+            "alt": "Cuplikan peta transportasi umum wilayah Jatinangor"
+          }
+        },
+        {
+          "group": "kampus",
+          "title": "Peta Transportasi Kampus - Wilayah Bojongsoang",
+          "href": "/assets/peta/Peta_Transportasi_Kampus_Bojongsoang.pdf",
+          "image": {
+            "src": "/assets/peta-bojongsoang-snippet.webp",
+            "alt": "Cuplikan peta transportasi umum wilayah Bojongsoang"
+          }
+        },
+        {
+          "group": "spesial",
+          "title": "Peta Angkot Kota Bandung",
+          "href": "/assets/peta/Peta_Angkot_Bandung.pdf",
+          "image": {
+            "src": "/assets/peta-angkot-bandung-snippet.webp",
+            "alt": "Cuplikan Peta Angkot Kota Bandung"
+          }
+        },
+        {
+          "group": "spesial",
+          "title": "Peta Trans Cirebon",
+          "href": "/assets/peta/Peta_Trans_Cirebon.pdf",
+          "image": {
+            "src": "/assets/peta-trans-cirebon-snippet.webp",
+            "alt": "Cuplikan Peta Trans Cirebon"
+          }
+        },
+        {
+          "group": "spesial",
+          "title": "Peta FD1 Metro Jabar Trans",
+          "href": "/assets/peta/Peta_Rute_Feeder_1_Metro_Jabar_Trans.pdf",
+          "image": {
+            "src": "/assets/peta-fd1-snippet.webp",
+            "alt": "Cuplikan peta FD1 Metro Jabar Trans"
+          }
+        },
+        {
+          "group": "spesial",
+          "title": "Peta Bus Kota Damri Tahun 1952",
+          "href": "/assets/peta/Peta_Damri_1952.pdf",
+          "image": {
+            "src": "/assets/peta-damri-1952-snippet.webp",
+            "alt": "Cuplikan Peta Bus Kota Damri tahun 1952"
+          }
+        },
+        {
+          "group": "spesial",
+          "title": "Peta Jalur Kereta Api yang Berpotensi Direaktivasi di Jawa Barat",
+          "href": "/assets/peta/Peta_Reaktivasi_Jawa_Barat.pdf",
+          "image": {
+            "src": "/assets/peta-reaktivasi-jawa-barat-snippet.webp",
+            "alt": "Cuplikan peta jalur kereta api yang berpotensi direaktivasi di Jawa Barat"
+          }
+        },
+        {
+          "group": "spesial",
+          "title": "Peta Rencana dan Reaktivasi Kereta Api Perkotaan Bandung (Jangka Panjang)",
+          "href": "/assets/peta/Peta_Rencana_dan_Reaktivasi_KA_Perkotaan_Bandung.pdf",
+          "image": {
+            "src": "/assets/peta-reaktivasi-KA-snippet.webp",
+            "alt": "Cuplikan peta rencana dan reaktivasi kereta api perkotaan Bandung (jangka panjang)"
+          }
+        },
+        {
+          "group": "spesial",
+          "title": "Peta Rencana dan Reaktivasi Kereta Api Perkotaan Bandung (Jangka Menengah)",
+          "href": "/assets/peta/Peta_Rencana_dan_Reaktivasi_KA_Perkotaan_Bandung_(2030).pdf",
+          "image": {
+            "src": "/assets/peta-reaktivasi-KA-2030-snippet.webp",
+            "alt": "Cuplikan peta rencana dan reaktivasi kereta api perkotaan Bandung (jangka menengah)"
+          }
+        }
+      ]
+    },
+    "blog": {
+      "title": "Blog",
+      "about": "Generated from _blog/*.md by action-scripts/build-blog.mjs. Edit the posts, not this list.",
+      "items": [
+        {
+          "title": "Bagaimana Perguruan Tinggi Seharusnya Turut Mendukung Perkembangan Transportasi Publik",
+          "href": "/blog/bagaimana-perguruan-tinggi-seharusnya-turut-mendukung-perkembangan-transportasi-publik",
+          "date": "2026-02-01",
+          "description": "Mengapa transportasi publik di Bandung tidak berkembang sebagaimana mestinya meskipun di wilayah ini berdiri kampus-kampus besar yang terbaik di Indonesia? Mengapa dari sekian banyak kampus sains-teknik dan kampus sosial-humaniora terbaik yang ada itu, mereka seolah berada di puncak “menara gading” yang memiliki dunianya sendiri dan tidak terhubung dengan keadaan yang dihadapi masyarakat?",
+          "hidden": true
+        },
+        {
+          "title": "Jangan Mudah Percaya Janji Reaktivasi",
+          "href": "/blog/jangan-mudah-percaya-janji-reaktivasi",
+          "date": "2025-05-23",
+          "image": {
+            "src": "/assets/blog/thumb/muka-padalarang-tagogapu.webp",
+            "alt": "Sinyal muka Stasiun Padalarang dari arah Tagogapu yang relnya kini tertutup rerumputan"
+          },
+          "description": "Rencana reaktivasi jalur kereta api di Jawa Barat kembali mencuat. Sama seperti wacana-wacana sebelumnya, timbul keraguan terhadap realisasi rencana ini. Lantas, haruskah kita pesimis?"
+        },
+        {
+          "title": "Bagaimana Nasib Jalur Kereta Api Cipatat-Padalarang?",
+          "href": "/blog/nasib-cipatat-padalarang",
+          "date": "2025-05-07",
+          "image": {
+            "src": "/assets/blog/thumb/lengkung-timur-cipatat.webp",
+            "alt": "Lengkungan jalur kereta api di timur Stasiun Cipatat"
+          },
+          "description": "Jalur yang sebelumnya menjadi penghubung utama Jakarta-Bandung kini dibiarkan hancur pelan-pelan. Lantas, bagaimana nasibnya di masa depan?"
+        },
+        {
+          "title": "Kopo, Kapan Punya Transportasi Massal?",
+          "href": "/blog/kopo-kapan-punya-transportasi-massal",
+          "date": "2025-05-03",
+          "image": {
+            "src": "/assets/blog/thumb/kemacetan-kopo.webp",
+            "alt": "Kemacetan di Jalan Kopo"
+          },
+          "description": "Kopo, siapa yang tidak tahu ruwetnya lalu lintas di sepanjang jalan ini. Jalan yang menjadi penghubung utama Soreang menuju Kota Bandung ini menanggung beban ribuan penglaju Bandung selatan setiap harinya. Sayangnya, Jalan Kopo dari Leuwipanjang hingga Soreang merupakan satu-satunya jalan utama dari Bandung selatan ke Kota Bandung yang tidak terlayani transportasi massal."
+        },
+        {
+          "title": "Janji Manis Reaktivasi Jalur Kereta Api: Catatan-catatan Penting dari Bandung Raya",
+          "href": "/blog/janji-manis-reaktivasi",
+          "date": "2025-04-28",
+          "image": {
+            "src": "/assets/blog/thumb/jembatan-ka-ciwidey.webp",
+            "alt": "Jembatan jalur kereta api nonaktif di Rancagoong, Ciwidey"
+          },
+          "description": "Beberapa waktu lalu, Pemerintah kembali menggulirkan wacana reaktivasi jalur kereta api nonaktif di Jawa Barat. Apa saja yang harus dipertimbangkan oleh para pemangku kepentingan supaya rencana ini tidak berujung janji semata."
+        },
+        {
+          "title": "Trans Metro Pasundan Kini Berubah Menjadi Metro Jabar Trans",
+          "href": "/blog/trans-metro-pasundan-berubah-menjadi-metro-jabar-trans",
+          "date": "2024-12-31",
+          "image": {
+            "src": "/assets/blog/thumb/mjt-2-ikea.webp",
+            "alt": "Metro Jabar Trans Koridor 2 di IKEA Kota Baru Parahyangan"
+          },
+          "description": "Jenama Metro Jabar Trans diluncurkan di Gedung Sate oleh Penjabat Gubernur Bey Machmudin dan mulai berlaku pada awal 2025, menggantikan Trans Metro Pasundan."
+        },
+        {
+          "title": "Mengenal Proyek BRT Bandung Raya",
+          "href": "/blog/mengenal-proyek-brt-bandung-raya",
+          "date": "2024-12-19",
+          "image": {
+            "src": "/assets/blog/thumb/mjt-2-ikea.webp",
+            "alt": "Metro Jabar Trans Koridor 2 di IKEA Kota Baru Parahyangan"
+          },
+          "description": "BRT Bandung Raya di depan mata. Transport for Bandung menjelaskan detail program yang akan menunjang mobilitas warga Bandung Raya ini.",
+          "hidden": true
+        },
+        {
+          "title": "Segregasi Penumpang di Stasiun-stasiun di Bandung: Naik Kereta Murah Silakan Jalan Jauh!",
+          "href": "/blog/segregasi-penumpang-di-stasiun-stasiun-di-bandung-naik-kereta-murah-silakan-jalan-jauh",
+          "date": "2022-06-14",
+          "image": {
+            "src": "/assets/blog/thumb/skybridge-bandung.webp",
+            "alt": "Jembatan penghubung Stasiun Bandung dilihat dari jembatan penyeberangan sisi timur"
+          },
+          "description": "Stasiun Bandung adalah stasiun kereta api utama di Kota Bandung sekaligus yang terbesar. Stasiun Bandung memiliki dua hall: utara dan selatan. Namun, kenapa penumpang KA lokal tidak bisa naik dari utara?"
+        }
+      ]
+    },
+    "kolaborator": {
+      "title": "Kolaborator Kami",
+      "items": [
+        {
+          "title": "Dinas Perhubungan Provinsi Jawa Barat",
+          "image": {
+            "src": "/assets/logo/small/Logo_Dishub_Jabar.webp",
+            "alt": "Logo Dinas Perhubungan Provinsi Jawa Barat"
+          }
+        },
+        {
+          "title": "Dinas Perhubungan Kota Bandung",
+          "image": {
+            "src": "/assets/logo/small/Logo_Dishub_Kota_Bandung.webp",
+            "alt": "Logo Dinas Perhubungan Kota Bandung"
+          }
+        },
+        {
+          "title": "Trans Metro Bandung",
+          "image": {
+            "src": "/assets/logo/small/Logo_Trans_Metro_Bandung.webp",
+            "alt": "Logo Trans Metro Bandung"
+          }
+        },
+        {
+          "title": "Teman Bus",
+          "image": {
+            "src": "/assets/logo/small/Logo_Teman_Bus.webp",
+            "alt": "Logo Teman Bus"
+          }
+        },
+        {
+          "title": "PT Kereta Api Indonesia (KAI)",
+          "image": {
+            "src": "/assets/logo/Logo_KAI.svg",
+            "alt": "Logo PT Kereta Api Indonesia (KAI)"
+          }
+        },
+        {
+          "title": "Terminal Leuwipanjang",
+          "image": {
+            "src": "/assets/logo/small/Logo_Terminal_Leuwipanjang.webp",
+            "alt": "Logo Terminal Leuwipanjang"
+          }
+        },
+        {
+          "title": "Kereta Cepat Indonesia China (KCIC)",
+          "image": {
+            "src": "/assets/logo/small/Logo_KCIC.webp",
+            "alt": "Logo Kereta Cepat Indonesia China (KCIC)"
+          }
+        },
+        {
+          "title": "DAMRI",
+          "image": {
+            "src": "/assets/logo/small/Logo_Damri.webp",
+            "alt": "Logo DAMRI"
+          }
+        },
+        {
+          "title": "Institute for Transportation and Development Policy (ITDP)",
+          "image": {
+            "src": "/assets/logo/small/Logo_ITDP.webp",
+            "alt": "Logo Institute for Transportation and Development Policy (ITDP)"
+          }
+        },
+        {
+          "title": "Edan Sepur Indonesia",
+          "image": {
+            "src": "/assets/logo/small/Logo_Edan_Sepur_Indonesia.webp",
+            "alt": "Logo Edan Sepur Indonesia"
+          }
+        },
+        {
+          "title": "Lakuna Kota",
+          "image": {
+            "src": "/assets/logo/small/Logo_Lakuna_Kota.webp",
+            "alt": "Logo Lakuna Kota"
+          }
+        },
+        {
+          "title": "Bike to Work Bandung",
+          "image": {
+            "src": "/assets/logo/small/Logo_Bike_to_Work_Bandung.webp",
+            "alt": "Logo Bike to Work Bandung"
+          }
+        },
+        {
+          "title": "Pencinta Damri Community",
+          "image": {
+            "src": "/assets/logo/small/Logo_PDC.webp",
+            "alt": "Logo Pencinta Damri Community"
+          }
+        },
+        {
+          "title": "BandungBergerak",
+          "image": {
+            "src": "/assets/logo/small/Logo_Bandung_Bergerak.webp",
+            "alt": "Logo BandungBergerak"
+          }
+        },
+        {
+          "title": "Demokrasi Kita",
+          "image": {
+            "src": "/assets/logo/small/Logo_Demokrasi_Kita.webp",
+            "alt": "Logo Demokrasi Kita"
+          }
+        },
+        {
+          "title": "Karasa.BDG",
+          "image": {
+            "src": "/assets/logo/small/Logo_Karasa.webp",
+            "alt": "Logo Karasa.BDG"
+          }
+        },
+        {
+          "title": "Enter Nusantara",
+          "image": {
+            "src": "/assets/logo/small/Logo_Enter_Nusantara.webp",
+            "alt": "Logo Enter Nusantara"
+          }
+        },
+        {
+          "title": "Cars Indonesia",
+          "image": {
+            "src": "/assets/logo/small/Logo_Cars_Indonesia.webp",
+            "alt": "Logo Cars Indonesia"
+          }
+        },
+        {
+          "title": "Jejak Kota",
+          "image": {
+            "src": "/assets/logo/small/Logo_Jejak_Kota.webp",
+            "alt": "Logo Jejak Kota"
+          }
+        },
+        {
+          "title": "Semua Berhak Nyaman",
+          "image": {
+            "src": "/assets/logo/small/Logo_Semua_Berhak_Nyaman.webp",
+            "alt": "Logo Semua Berhak Nyaman"
+          }
+        },
+        {
+          "title": "Kind Cities",
+          "image": {
+            "src": "/assets/logo/small/Logo_Kind_Cities.webp",
+            "alt": "Logo Kind Cities"
+          }
+        },
+        {
+          "title": "Isola Pos",
+          "image": {
+            "src": "/assets/logo/small/Logo_Isola_Pos.webp",
+            "alt": "Logo Isola Pos"
+          }
+        },
+        {
+          "title": "Cerita di",
+          "image": {
+            "src": "/assets/logo/small/Logo_Cerita_di.webp",
+            "alt": "Logo Cerita di"
+          }
+        },
+        {
+          "title": "Wibu Baleendah",
+          "image": {
+            "src": "/assets/logo/small/Logo_Wibu_Baleendah.webp",
+            "alt": "Logo Wibu Baleendah"
+          }
+        }
+      ]
+    },
+    "liputan": {
+      "title": "Liputan Media dan Penelitian",
+      "items": [
+        {
+          "title": "Jalur Pejalan Kaki Bandung Bagus, tapi Kalah Prioritas dari Kendaraan Pribadi",
+          "href": "https://jabar.idntimes.com/news/jawa-barat/jalur-pejalan-kaki-bandung-bagus-tapi-kalah-prioritas-dari-kendaraan-pribadi-00-9y7yl-tb28fj",
+          "date": "2025-12-29",
+          "source": "IDN Times Jabar",
+          "image": {
+            "src": "/assets/tentang-kami/thumb/kendaraan_di_trotoar.webp",
+            "alt": "Mobil diparkir di atas trotoar di Bandung"
+          },
+          "description": "Koalisi Mobilitas Ramah Lingkungan Berkelanjutan di Kota Bandung mempertanyakan kinerja pemerintah daerah dalam menyediakan fasilitas bagi pejalan kaki dan pesepeda yang makin hari makin tidak bisa digunakan secara optimal."
+        },
+        {
+          "title": "Mengurai Perkara Parah Kemacetan Bandung di Mata Orang-orang Muda",
+          "href": "https://bandungbergerak.id/article/detail/1599699/mengurai-perkara-parah-kemacetan-bandung-di-mata-orang-orang-muda",
+          "date": "2025-08-19",
+          "source": "BandungBergerak",
+          "image": {
+            "src": "/assets/tentang-kami/thumb/9187.webp",
+            "alt": "Angkot terjebak kemacetan di Bandung"
+          },
+          "description": "Kelas Liar 2 berisi orang-orang muda yang membedah isu-isu perkotaan seperti kemacetan di Bandung Raya. Transportasi umum dan penataan kota menjadi sorotan."
+        },
+        {
+          "title": "Revitalisasi Halte Bus di Bandung di Mata Pengguna Transportasi Publik, Banyak yang Harus Diperbaiki",
+          "href": "https://bandungbergerak.id/article/detail/1598743/revitalisasi-halte-bus-di-bandung-di-mata-pengguna-transportasi-publik-banyak-yang-harus-diperbaiki",
+          "date": "2025-02-11",
+          "source": "BandungBergerak",
+          "image": {
+            "src": "/assets/tentang-kami/thumb/12647.webp",
+            "alt": "Halte bus dan bus di Bandung"
+          },
+          "description": "Jumlah halte di Bandung mencapai 228 unit dengan beragam kondisi, di antaranya halte-halte yang kondisinya buruk dan kurang terakses oleh masyarakat."
+        },
+        {
+          "title": "Mencari Solusi Menata Transportasi Bandung di Era Pemimpin Baru",
+          "href": "https://tirto.id/mencari-solusi-menata-transportasi-bandung-di-era-pemimpin-baru-g7zi",
+          "date": "2025-01-22",
+          "source": "Tirto.id",
+          "image": {
+            "src": "/assets/tentang-kami/thumb/wilayah-cibiru-bandung_ratio-16x9.webp",
+            "alt": "Kemacetan di Gegerkalong, Bandung"
+          },
+          "description": "Transportasi umum di Bandung dinilai masih jauh dari sempurna. Apa penyebabnya?"
+        },
+        {
+          "title": "Orang-orang Muda Bandung Mempertanyakan Mengapa Pemerintah Enggan Membangun Transportasi Publik yang Aman dan Nyaman?",
+          "href": "https://bandungbergerak.id/article/detail/1598293/orang-orang-muda-bandung-mempertanyakan-mengapa-pemerintah-enggan-membangun-transportasi-publik-yang-aman-dan-nyaman",
+          "date": "2024-11-12",
+          "source": "BandungBergerak",
+          "image": {
+            "src": "/assets/tentang-kami/thumb/11874.webp",
+            "alt": "Ilustrasi kebingungan warga Bandung"
+          },
+          "description": "Orang-orang muda Bandung mengingatkan, pembangunan transportasi publik mesti didasari pelayanan terhadap masyarakat, bukan untuk mencari untung."
+        },
+        {
+          "title": "Komunitas Transport for Bandung: Swadaya untuk Perbaikan Transportasi di Bandung Raya",
+          "href": "https://www.bandung.go.id/citizen/detail/325/komunitas-transport-for-bandung-swadaya-untuk-perbaikan-transportasi-di-bandung-raya-1716967391",
+          "date": "2024-06-03",
+          "source": "Humas Kota Bandung",
+          "image": {
+            "src": "/assets/tentang-kami/thumb/3rxeKXwTyJxv2tkxcO5enUgPCEhmRXuV5hN74Jpk.webp",
+            "alt": "Tim Transport for Bandung berkampanye di Unpad Jatinangor"
+          },
+          "description": "Bertekad untuk mengubah wajah transportasi umum di Bandung Raya, Komunitas Transport for Bandung mencoba untuk memulai perubahan dengan langkah-langkah kecil yang berarti: dari membuat peta hingga memasang papan informasi di rambu dan halte."
+        },
+        {
+          "title": "Perencanaan Partisipatif untuk Masa Depan Mobilitas Bandung",
+          "href": "https://itdp-indonesia.org/2024/05/perencanaan-partisipatif-untuk-masa-depan-mobilitas-bandung/",
+          "date": "2024-05-17",
+          "source": "ITDP Indonesia",
+          "image": {
+            "src": "/assets/tentang-kami/thumb/Kotabaik-Event.webp",
+            "alt": "Peserta diskusi di dalam ruangan"
+          },
+          "description": "Kotabaik.id menggelar forum diskusi dan lokakarya mini yang membahas pentingnya partisipasi masyarakat dalam perencanaan transportasi untuk masa depan mobilitas di Kota Bandung, dengan tiga narasumber dari ITDP Indonesia, Dinas Perhubungan Kota Bandung, dan Transport for Bandung."
+        },
+        {
+          "title": "Bus DAMRI Ledeng-Leuwipanjang Is Back Mulai Hari ini, Simak Jadwal, Rute Halte, Tarif dan Cara Naik",
+          "href": "https://prfmnews.pikiran-rakyat.com/bandung-raya/pr-137807197/bus-damri-ledeng-leuwipanjang-is-back-mulai-hari-ini-simak-jadwal-rute-halte-tarif-dan-cara-naik?page=all",
+          "date": "2024-03-07",
+          "source": "PRFM News",
+          "image": {
+            "src": "/assets/tentang-kami/thumb/3875172413.webp",
+            "alt": "Bus DAMRI berwarna biru"
+          },
+          "description": "Layanan bus DAMRI rute Terminal Leuwipanjang – Terminal Ledeng, Kota Bandung, kembali beroperasi mulai hari ini, Kamis 7 Maret 2024."
+        },
+        {
+          "title": "Menanti Reaktivasi Bus DAMRI Leuwipanjang—Ledeng",
+          "href": "https://isolapos.com/2024/03/menanti-reaktivasi-bus-damri-leuwipanjang-ledeng/",
+          "date": "2024-03-04",
+          "source": "Isola Pos",
+          "image": {
+            "src": "/assets/tentang-kami/thumb/IMG_20240303_162458-750x430.webp",
+            "alt": "Stiker protes pada papan penunjuk bus di dekat UPI"
+          },
+          "description": "Akhir Oktober 2021 menjadi momen bersejarah di mana Djawatan Angkoetan Motor Republik Indonesia (DAMRI) Cabang Bandung menghentikan 8 rute bus DAMRI dengan alasan kondisi finansial perusahaan yang merugi."
+        },
+        {
+          "title": "Ironi Transportasi Bandung: Potensi Besar, Minim Perhatian",
+          "href": "https://www.detik.com/jabar/berita/d-7051140/ironi-transportasi-bandung-potensi-besar-minim-perhatian",
+          "date": "2023-11-23",
+          "source": "detikJabar",
+          "image": {
+            "src": "/assets/tentang-kami/thumb/bus-listrik-tmp-koridor-4-sebagai-salah-satu-transportasi-umum-kota-bandung_169.webp",
+            "alt": "Bus Trans Metro Pasundan di Terminal Leuwipanjang"
+          },
+          "description": "Kota Bandung sering kali menjadi kota yang estetikanya diromantisasi oleh masyarakat, terlebih di media sosial. Namun, satu hal yang kadang terlupakan adalah kemacetan yang memeluk Bandung dengan eratnya."
+        },
+        {
+          "title": "Runyam, Transportasi Publik Bandung belum Nyaman",
+          "href": "https://bandungbergerak.id/article/detail/158787/runyam-transportasi-publik-bandung-belum-nyaman",
+          "date": "2023-09-13",
+          "source": "BandungBergerak",
+          "image": {
+            "src": "/assets/tentang-kami/thumb/2076.webp",
+            "alt": "Penumpang di dalam bus"
+          },
+          "description": "Komunitas Semua Berhak Nyaman mendiskusikan kondisi transportasi publik di Bandung. Warga Bandung belum mendapatkan kenyamanan dalam mengakses fasilitas dasar ini."
+        },
+        {
+          "title": "Kabar Gembira! Penunjuk Arah Dipasang di Halte Kota Bandung Demi Memudahkan Pengguna Transportasi Umum",
+          "href": "https://jurnalsoreang.pikiran-rakyat.com/jawa-barat/pr-1016763065/kabar-gembira-penunjuk-arah-dipasang-di-halte-kota-bandung-demi-memudahkan-pengguna-transportasi-umum?page=all",
+          "date": "2023-06-10",
+          "source": "Jurnal Soreang",
+          "image": {
+            "src": "/assets/tentang-kami/thumb/1746020163.webp",
+            "alt": "Halte bus dengan beberapa penumpang di PT INTI, Tegallega"
+          },
+          "description": "Halte di Kota Bandung belum dilengkapi dengan penunjuk arah. Oleh karena itu, penunjuk arah sangat diperlukan demi memudahkan pengguna transportasi umum di Kota Bandung."
+        },
+        {
+          "title": "Sisi Lain Bandung dengan Segala Kemacetannya",
+          "href": "https://kumparan.com/arvin-nugroho/sisi-lain-bandung-dengan-segala-kemacetannya-1zqbQVxG07h/full",
+          "date": "2023-02-21",
+          "source": "Kumparan/Arvin Nugroho",
+          "image": {
+            "src": "/assets/tentang-kami/thumb/01gss4cpc5j5aqh3rs2xjp6f6r.webp",
+            "alt": "Penumpang di dalam bus Trans Metro Pasundan"
+          },
+          "description": "Kotabaik.id menggelar forum diskusi dan lokakarya mini yang membahas pentingnya partisipasi masyarakat dalam perencanaan transportasi untuk masa depan mobilitas di Kota Bandung, dengan tiga narasumber dari ITDP Indonesia, Dinas Perhubungan Kota Bandung, dan Transport for Bandung."
+        },
+        {
+          "title": "Profil Transport for Bandung: Sukarela Membenahi Transportasi Publik",
+          "href": "https://bandungbergerak.id/article/detail/14888/profil-transportforbandung-sukarela-membenahi-transportasi-publik",
+          "date": "2023-01-11",
+          "source": "BandungBergerak",
+          "image": {
+            "src": "/assets/tentang-kami/thumb/5851.webp",
+            "alt": "Tim Transport for Bandung di dalam bus"
+          },
+          "description": "Komunitas TransportforBandung menjadi wadah sukarela untuk mewujudkan transportasi publik yang lebih baik di Bandung Raya."
+        },
+        {
+          "title": "Angkot daze: the complicated history of Indonesia's public transportation",
+          "href": "https://www.thejakartapost.com/paper/2023/01/10/angkot-daze-the-complicated-history-of-indonesias-public-transportation.html",
+          "date": "2023-01-10",
+          "source": "The Jakarta Post",
+          "image": {
+            "src": "/assets/tentang-kami/thumb/2023_01_04_134143_1672801465._large.webp",
+            "alt": "Angkot hijau di Bandung"
+          },
+          "description": "The tangled existence of Bandung's angkot and its future in the city’s modern landscape."
+        },
+        {
+          "title": "5.000 Warga Soreang Isi Petisi Dukung Trans Metro Pasundan Beroperasi",
+          "href": "https://www.detik.com/jabar/berita/d-6386550/5-000-warga-soreang-isi-petisi-dukung-trans-metro-pasundan-beroperasi",
+          "date": "2022-11-03",
+          "source": "detikJabar",
+          "image": {
+            "src": "/assets/tentang-kami/thumb/warga-dukung-tmp-kembali-beroperasi_169.webp",
+            "alt": "Warga Soreang bersama petugas Dishub Jabar"
+          },
+          "description": "Warga Soreang, Kabupaten Bandung menyerahkan 5.000 lebih petisi kepada Dinas Perhubungan (Dishub) Jawa Barat. Penyerahan petisi warga juga didampingi organisasi Transport for Bandung dan Change.org Indonesia."
+        }
+      ]
+    }
+  }
+}

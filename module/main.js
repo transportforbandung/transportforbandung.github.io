@@ -35,25 +35,28 @@ document.addEventListener('DOMContentLoaded', () => {
 
 // Event Delegation Handler
 function handleDocumentClick(e) {
+  // Close an open <details class="dropdown"> menu when clicking outside it
+  document.querySelectorAll('details.dropdown[open]').forEach(menu => {
+    if (!menu.contains(e.target)) menu.removeAttribute('open');
+  });
+
   // Handle popup links
   if (e.target.closest('.popup-link')) {
     e.preventDefault();
-    const popupId = e.target.closest('.popup-link').getAttribute('data-popup');
-    const popup = document.getElementById(popupId);
-    if (popup) popup.style.display = 'block';
+    const link = e.target.closest('.popup-link');
+    openPopup(document.getElementById(link.getAttribute('data-popup')), link);
     return;
   }
 
   // Handle popup close buttons
   if (e.target.closest('.popup-close-button')) {
-    const popup = e.target.closest('.popup');
-    if (popup) popup.style.display = 'none';
+    closePopup(e.target.closest('.popup'));
     return;
   }
 
   // Handle popup background clicks
   if (e.target.classList.contains('popup')) {
-    e.target.style.display = 'none';
+    closePopup(e.target);
     return;
   }
 
@@ -87,6 +90,33 @@ function handleDocumentClick(e) {
     });
   }
 }
+
+// Popups: move focus into the popup on open and back to its link on close
+let popupOpener = null;
+
+function openPopup(popup, opener) {
+  if (!popup) return;
+  popupOpener = opener || null;
+  popup.style.display = 'block';
+  const closeButton = popup.querySelector('.popup-close-button');
+  if (closeButton) closeButton.focus();
+}
+
+function closePopup(popup) {
+  if (!popup) return;
+  popup.style.display = 'none';
+  if (popupOpener) popupOpener.focus();
+  popupOpener = null;
+}
+
+// Esc closes an open popup or the "Versi Sebelumnya" menu
+document.addEventListener('keydown', (e) => {
+  if (e.key !== 'Escape') return;
+  document.querySelectorAll('.popup').forEach(popup => {
+    if (popup.style.display === 'block') closePopup(popup);
+  });
+  document.querySelectorAll('details.dropdown[open]').forEach(menu => menu.removeAttribute('open'));
+});
 
 // Initialize Footnotes
 function initFootnotes() {
@@ -141,16 +171,39 @@ function startCountingAnimation(counterElement, targetNumber) {
 }
 
 // Initialize Collapsible Bars
+// The open height comes from the content itself (scrollHeight), not the
+// fixed max-height in CSS, so a long list of maps is never cut off.
 function initCollapsibleBars() {
   document.addEventListener('click', (e) => {
-    if (e.target.closest('.collapsible-bar')) {
-      const bar = e.target.closest('.collapsible-bar');
-      const content = bar.nextElementSibling;
-      const arrow = bar.querySelector('.collapsible-bar-arrow');
+    const bar = e.target.closest('.collapsible-bar');
+    if (!bar) return;
+    const content = bar.nextElementSibling;
+    const arrow = bar.querySelector('.collapsible-bar-arrow');
+    const opening = !content.classList.contains('open');
 
-      bar.classList.toggle('active');
-      content.classList.toggle('open');
-      arrow.classList.toggle('rotate');
+    bar.classList.toggle('active', opening);
+    bar.setAttribute('aria-expanded', String(opening));
+    if (arrow) arrow.classList.toggle('rotate', opening);
+
+    if (opening) {
+      content.classList.add('open');
+      content.style.maxHeight = `${content.scrollHeight}px`;
+    } else {
+      // Start from the real height so the closing animation still runs
+      content.style.maxHeight = `${content.scrollHeight}px`;
+      void content.offsetHeight;
+      content.classList.remove('open');
+      content.style.maxHeight = '';
+    }
+  });
+
+  // Once open, drop the limit so images that load later can still grow it
+  document.addEventListener('transitionend', (e) => {
+    const content = e.target;
+    if (e.propertyName === 'max-height' &&
+        content.classList.contains('collapsible-content') &&
+        content.classList.contains('open')) {
+      content.style.maxHeight = 'none';
     }
   });
 }
@@ -342,10 +395,11 @@ function closeDownloadForm() {
   document.getElementById('formStatus').textContent = '';
 }
 
-document.getElementById('downloadForm').addEventListener('submit', async function (e) {
+// Only pages with the data download form (peta.html) have #downloadForm
+document.getElementById('downloadForm')?.addEventListener('submit', async function (e) {
   e.preventDefault();
   const status = document.getElementById('formStatus');
-  status.textContent = 'Memroses...';
+  status.textContent = 'Memproses...';
 
   const payload = {
     name: document.getElementById('name').value,

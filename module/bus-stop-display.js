@@ -118,21 +118,6 @@ async function generateEnhancedPopup(stopProps) {
     // Determine if it has shelter based on category
     const hasShelter = category.includes('shelter_yes');
     
-    // Map category to icon path (same as busStopIcons)
-    const getIconPath = (category) => {
-        const iconMap = {
-            "1_shelter_yes_pole_none": 'assets/bus-stop-icon/Bus-Stop-Halte-Button.svg',
-            "2_shelter_none_pole_sign": 'assets/bus-stop-icon/Bus-Stop-Rambu-Button.svg',
-            "3_shelter_none_pole_totem": 'assets/bus-stop-icon/Bus-Stop-Totem-Button.svg',
-            "4_shelter_none_pole_flag": 'assets/bus-stop-icon/Bus-Stop-Flag-Button.svg',
-            "5_shelter_yes_pole_sign": 'assets/bus-stop-icon/Bus-Stop-Halte+Rambu-Button.svg',
-            "6_shelter_yes_pole_totem": 'assets/bus-stop-icon/Bus-Stop-Halte+Totem-Button.svg',
-            "7_shelter_yes_pole_flag": 'assets/bus-stop-icon/Bus-Stop-Halte+Flag-Button.svg',
-            "8_shelter_none_pole_none": 'assets/bus-stop-icon/Bus-Stop-Virtual-Button.svg'
-        };
-        return iconMap[category] || iconMap["8_shelter_none_pole_none"];
-    };
-    
     // Function to get facility icon based on value
     const getFacilityIcon = (value, type) => {
         let iconSVG, color, text;
@@ -274,8 +259,7 @@ async function generateEnhancedPopup(stopProps) {
                     <!-- Column 1: Icon (spans both rows) -->
                     <div style="flex: 0 0 60px; display: flex; align-items: center; justify-content: center; 
                          padding: 8px; background: #f8f9fa; border-radius: 8px 0 0 8px; border-right: 1px solid #e9ecef;">
-                        <img src="${getIconPath(category)}" 
-                             alt="Bus stop icon" 
+                        <img src="assets/bus-stop-icon/Bus-Stop.svg" alt=""
                              style="width: 40px; height: 40px; object-fit: contain;">
                     </div>
                     
@@ -366,7 +350,7 @@ async function generateEnhancedPopup(stopProps) {
         });
     
     if (sortedCategories.length > 0) {
-        html += `<div class="route-categories" style="max-height: 280px; overflow-y: auto; padding-right: 4px;">`;
+        html += `<div class="route-categories">`;
         
         // Display categories in the correct order
         sortedCategories.forEach(categoryName => {
@@ -509,11 +493,11 @@ function initializeBusStopControls() {
     busStopControl.innerHTML = `
         <div class="form-check form-switch">
             <input class="form-check-input" type="checkbox" id="bus-stop-toggle" checked>
-            <label class="form-check-label fw-bold" for="bus-stop-toggle" style="font-size: 0.9rem;">
+            <label class="form-check-label fw-bold" for="bus-stop-toggle">
                 <i class="bi bi-geo-alt-fill me-1"></i>Tampilkan Halte Bus
             </label>
         </div>
-        <small class="text-muted d-block mt-1" style="font-size: 0.75rem;">Klik halte untuk melihat rute</small>
+        <small class="text-muted d-block mt-1" style="font-size: 12px;">Klik halte untuk melihat rute</small>
     `;
     
     routeContainer.insertBefore(busStopControl, routeContainer.firstChild);

@@ -73,7 +73,7 @@ function initGPSTracking() {
     }
 
     const userIcon = L.icon({
-        iconUrl: 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/images/marker-icon.png',
+        iconUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png',
         iconSize: [25, 41],
         iconAnchor: [12, 41],
     });
@@ -134,6 +134,10 @@ function createGPSButton() {
     gpsButton = new GPSButton({ position: 'topleft' }).addTo(map);
 }
 
+// Route list panel. It sits directly in the map container (not inside a Leaflet
+// control) so that on phones it can dock to the bottom edge as a sheet; layout is
+// in style.css (.route-panel). This function only moves the markup in and toggles it.
+// Opens by default on desktop when the page sets routeConfig.openRoutesOnDesktop.
 function addRouteContainerControl() {
     const sourceElement = document.getElementById('sidebar-map');
     if (!sourceElement) {
@@ -141,77 +145,82 @@ function addRouteContainerControl() {
         return;
     }
 
-    const mobileMediaQuery = window.matchMedia('(max-width: 768px)');
+    const panel = L.DomUtil.create('div', 'route-panel sidebar-content border bg-white shadow', map.getContainer());
+    panel.id = 'route-panel';
+    // Move the sidebar into the map rather than copying it, so its ids
+    // (route-container, data-updated) exist once and listeners survive.
+    while (sourceElement.firstChild) panel.appendChild(sourceElement.firstChild);
+    sourceElement.remove();
+    // Clicks, drags and scrolling inside the panel must not move the map
+    L.DomEvent.disableClickPropagation(panel);
+    L.DomEvent.disableScrollPropagation(panel);
 
-    const RouteContainerControl = L.Control.extend({
+    // On phones the panel is a bottom sheet. Opening it makes the map
+    // taller, so the sheet covers only SHEET_OVERLAP px of the map as it was.
+    const SHEET_OVERLAP = 96;
+    const phone = window.matchMedia('(max-width: 768px)');
+    const mapEl = map.getContainer();
+    let fullscreen = false;
+    const fitMapToSheet = (open, scroll) => {
+        const extend = open && phone.matches && !fullscreen;
+        mapEl.style.height = '';
+        // The site header is fixed, so it hides the top of the viewport
+        const header = document.querySelector('header.navbar');
+        const headerBottom = header ? header.getBoundingClientRect().bottom : 0;
+        if (extend) {
+            const baseHeight = mapEl.offsetHeight;
+            const wanted = baseHeight + Math.max(0, panel.offsetHeight - SHEET_OVERLAP);
+            // Keep the whole map, toggle and sheet on screen at once
+            const fits = window.innerHeight - headerBottom - 16;
+            mapEl.style.height = `${Math.max(baseHeight, Math.min(wanted, fits))}px`;
+        }
+        map.invalidateSize({ pan: false });
+        if (extend && scroll) {
+            // Scroll the page (not the map) so the map sits just below the header
+            const rect = mapEl.getBoundingClientRect();
+            let by = 0;
+            if (rect.bottom > window.innerHeight - 8) by = rect.bottom - (window.innerHeight - 8);
+            if (rect.top - by < headerBottom + 8) by = rect.top - (headerBottom + 8);
+            if (by !== 0) window.scrollBy({ top: by, behavior: 'smooth' });
+        }
+    };
+
+    let button;
+    const setOpen = (open, scroll = false) => {
+        panel.classList.toggle('is-open', open);
+        fitMapToSheet(open, scroll);
+        const label = open ? 'Tutup daftar rute' : 'Buka daftar rute';
+        button.innerHTML = open ? '<i class="bi bi-x-lg"></i>' : '<i class="bi bi-list"></i>';
+        button.setAttribute('aria-expanded', String(open));
+        button.setAttribute('aria-label', label);
+        button.title = label;
+    };
+
+    const RouteToggle = L.Control.extend({
         options: { position: 'topright' },
-
-        onAdd: function(map) {
-            const container = L.DomUtil.create('div', 'route-container-control shadow rounded m-2 position-absolute');
-            container.style.top = '0';
-            container.style.right = '0';
-
-            const contentDiv = L.DomUtil.create('div', 'sidebar-content border bg-white shadow rounded overflow-auto position-absolute');
-            contentDiv.style.zIndex = '1000';
-            contentDiv.style.right = '-500px';
-            contentDiv.style.top = '65px';
-            contentDiv.style.maxHeight = '500px';
-            contentDiv.style.transition = 'right 0.3s ease, width 0.3s ease';
-            contentDiv.innerHTML = sourceElement.innerHTML;
-
-            const updateDimensions = () => {
-                if (mobileMediaQuery.matches) {
-                    container.style.width = '250px';
-                    contentDiv.style.width = '250px';
-                    contentDiv.style.maxHeight = '250px';
-                    contentDiv.style.top = '55px';
-                } else {
-                    container.style.width = '400px';
-                    contentDiv.style.width = '400px';
-                    contentDiv.style.maxHeight = '500px';
-                    contentDiv.style.top = '65px';
-                }
-            };
-
-            updateDimensions();
-            mobileMediaQuery.addEventListener('change', updateDimensions);
-
-            const toggleButton = L.DomUtil.create('button', 'btn btn-primary m-3 border shadow rounded position-absolute');
-            toggleButton.innerHTML = '<i class="bi bi-list"></i>';
-            toggleButton.style.top = '-.1rem';
-            toggleButton.style.right = '0';
-            toggleButton.style.zIndex = '1001';
-            toggleButton.style.pointerEvents = 'all';
-
-            L.DomEvent.disableScrollPropagation(contentDiv);
-
-            container.appendChild(contentDiv);
-            container.appendChild(toggleButton);
-
-            let isSidebarVisible = false;
-
-            toggleButton.addEventListener('pointerdown', function(e) {
-                e.preventDefault();
-                e.stopPropagation();
-
-                if (isSidebarVisible) {
-                    contentDiv.style.right = mobileMediaQuery.matches ? '-300px' : '-500px';
-                    toggleButton.innerHTML = '<i class="bi bi-list"></i>';
-                } else {
-                    contentDiv.style.right = '16px';
-                    toggleButton.innerHTML = '<i class="bi bi-x-lg"></i>';
-                }
-
-                isSidebarVisible = !isSidebarVisible;
-            });
-
-            map.on('remove', () => {
-                mobileMediaQuery.removeEventListener('change', updateDimensions);
-            });
-
-            return container;
+        onAdd: function () {
+            button = L.DomUtil.create('button', 'btn btn-primary shadow route-panel-toggle');
+            button.type = 'button';
+            button.setAttribute('aria-controls', 'route-panel');
+            L.DomEvent.disableClickPropagation(button);
+            L.DomEvent.on(button, 'click', () => setOpen(!panel.classList.contains('is-open'), true));
+            return button;
         }
     });
+    map.addControl(new RouteToggle());
 
-    map.addControl(new RouteContainerControl());
+    const config = window.routeConfig || {};
+    setOpen(Boolean(config.openRoutesOnDesktop) && !phone.matches);
+
+    const refit = () => fitMapToSheet(panel.classList.contains('is-open'), false);
+    phone.addEventListener('change', refit);
+    // Follow the sheet when a category opens or the search narrows the list
+    let lastSheetHeight = 0;
+    new ResizeObserver(() => {
+        if (panel.offsetHeight === lastSheetHeight) return;
+        lastSheetHeight = panel.offsetHeight;
+        if (phone.matches && panel.classList.contains('is-open')) refit();
+    }).observe(panel);
+    map.on('enterFullscreen', () => { fullscreen = true; refit(); });
+    map.on('exitFullscreen', () => { fullscreen = false; refit(); });
 }
