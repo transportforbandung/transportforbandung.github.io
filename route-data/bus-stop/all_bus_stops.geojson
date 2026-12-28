@@ -1864,8 +1864,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          107.5602144,
-          -6.8953708
+          107.5602122,
+          -6.8953619
         ]
       },
       "properties": {
@@ -3267,10 +3267,11 @@
         "bench": "no",
         "bin": "no",
         "routes": [
+          4291189,
           4637081,
           4637686
         ],
-        "route_count": 2,
+        "route_count": 3,
         "category": "3_shelter_none_pole_totem"
       }
     },
@@ -3354,10 +3355,9 @@
           4308299,
           4308300,
           4432470,
-          17553836,
-          17771220
+          17553836
         ],
-        "route_count": 6,
+        "route_count": 5,
         "category": "1_shelter_yes_pole_none"
       }
     },
@@ -3828,6 +3828,7 @@
         "routes": [
           4291189,
           4637686,
+          4648025,
           4650909,
           4650925,
           16644123,
@@ -3835,7 +3836,7 @@
           17553836,
           17553837
         ],
-        "route_count": 8,
+        "route_count": 9,
         "category": "8_shelter_none_pole_none"
       }
     },
@@ -9621,10 +9622,11 @@
           4284600,
           4308485,
           4308486,
+          4635390,
           4642502,
           16650576
         ],
-        "route_count": 5,
+        "route_count": 6,
         "category": "1_shelter_yes_pole_none"
       }
     },
@@ -20834,9 +20836,10 @@
           4291047,
           4291189,
           4422550,
-          4635390
+          4635390,
+          4635842
         ],
-        "route_count": 4,
+        "route_count": 5,
         "category": "3_shelter_none_pole_totem"
       }
     },
@@ -30493,6 +30496,7 @@
         "bench": null,
         "bin": null,
         "routes": [
+          4284600,
           5517528,
           16634809,
           16650576,
@@ -30500,7 +30504,7 @@
           17771075,
           18768804
         ],
-        "route_count": 6,
+        "route_count": 7,
         "category": "8_shelter_none_pole_none"
       }
     },
@@ -30522,13 +30526,14 @@
         "bench": null,
         "bin": null,
         "routes": [
+          4284600,
           4433069,
           16648201,
           16650577,
           17565369,
           18768805
         ],
-        "route_count": 5,
+        "route_count": 6,
         "category": "8_shelter_none_pole_none"
       }
     },
@@ -30667,9 +30672,10 @@
         "routes": [
           4432470,
           4634057,
+          4635390,
           16650577
         ],
-        "route_count": 3,
+        "route_count": 4,
         "category": "8_shelter_none_pole_none"
       }
     },
@@ -30850,9 +30856,10 @@
         "bin": null,
         "routes": [
           4284600,
+          4635390,
           16650576
         ],
-        "route_count": 2,
+        "route_count": 3,
         "category": "1_shelter_yes_pole_none"
       }
     },
@@ -30874,10 +30881,11 @@
         "bench": null,
         "bin": null,
         "routes": [
+          3415464,
           4634057,
           16650577
         ],
-        "route_count": 2,
+        "route_count": 3,
         "category": "1_shelter_yes_pole_none"
       }
     },
@@ -31174,8 +31182,10 @@
         "lit": null,
         "bench": null,
         "bin": null,
-        "routes": [],
-        "route_count": 0,
+        "routes": [
+          4643109
+        ],
+        "route_count": 1,
         "category": "6_shelter_yes_pole_totem"
       }
     },
@@ -31245,8 +31255,10 @@
         "lit": null,
         "bench": null,
         "bin": null,
-        "routes": [],
-        "route_count": 0,
+        "routes": [
+          4635390
+        ],
+        "route_count": 1,
         "category": "8_shelter_none_pole_none"
       }
     },
@@ -31267,8 +31279,11 @@
         "lit": null,
         "bench": "yes",
         "bin": null,
-        "routes": [],
-        "route_count": 0,
+        "routes": [
+          4291189,
+          4634057
+        ],
+        "route_count": 2,
         "category": "1_shelter_yes_pole_none"
       }
     },
@@ -31443,8 +31458,10 @@
         "lit": null,
         "bench": null,
         "bin": null,
-        "routes": [],
-        "route_count": 0,
+        "routes": [
+          4643109
+        ],
+        "route_count": 1,
         "category": "8_shelter_none_pole_none"
       }
     },
@@ -31482,13 +31499,16 @@
       "properties": {
         "id": 14507638962,
         "name": "Sekeloa",
-        "shelter": null,
+        "shelter": "no",
         "pole": null,
         "lit": null,
         "bench": null,
         "bin": null,
-        "routes": [],
-        "route_count": 0,
+        "routes": [
+          4291189,
+          4634057
+        ],
+        "route_count": 2,
         "category": "8_shelter_none_pole_none"
       }
     }
