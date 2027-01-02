@@ -2,6 +2,7 @@ import json
 import os
 import geopandas as gpd
 from shapely.geometry import shape
+from remove_stale import remove_stale
 
 def sanitize_filename(name):
     return "".join([c if c.isalnum() or c in (' ', '-', '_') else '_' for c in name]).strip()
@@ -71,6 +72,12 @@ def main():
                 gdf = gpd.GeoDataFrame.from_features(point_features)
                 gdf.crs = 'EPSG:4326'
                 gdf.to_file(os.path.join(route_output_dir, 'stops.shp'))
+
+    current_names = {
+        sanitize_filename(route['name'])
+        for category in routes_data['categories'] for route in category['routes']
+    }
+    remove_stale(output_dir, current_names)
 
 if __name__ == '__main__':
     main()

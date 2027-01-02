@@ -182,6 +182,61 @@
                             href="https://opendatacommons.org/licenses/odbl/" target="_blank">Open Database License
                             (ODbL)</a>: cantumkan atribusi ©OpenStreetMap contributors dan Transport for Bandung saat
                         mendistribusikan ulang data maupun karya turunannya.</p>
+                    <div class="data-info">
+                        <details class="accordion">
+                            <summary class="accordion-button">Apa isi data ini?</summary>
+                            <div class="accordion-body">
+                                <p>Data ini berisi jalur kereta api perkotaan, Metro Jabar Trans, Trans Metro Bandung, bus
+                                    kota DAMRI, angkot, elf, dan shuttle berjadwal di Bandung Raya dan sekitarnya.</p>
+                                <p>Rute pergi dan pulang umumnya dipisah ke berkas yang berbeda.</p>
+                            </div>
+                        </details>
+                        <details class="accordion">
+                            <summary class="accordion-button">Pilih SHP atau KML?</summary>
+                            <div class="accordion-body">
+                                <ul>
+                                    <li><strong>SHP</strong> cocok untuk analisis di aplikasi GIS seperti QGIS dan ArcGIS.
+                                        Setiap rute memiliki berkas garis sendiri, sedangkan titik pemberhentian semua rute
+                                        digabung dalam satu berkas bernama "Titik Pemberhentian". Format ini menggunakan
+                                        koordinat WGS 84 (EPSG:4326).</li>
+                                    <li><strong>KML</strong> cocok untuk melihat rute di Google Earth atau Google My Maps.
+                                        Berkas ini memuat garis rute dan titik pemberhentian yang tersedia.</li>
+                                </ul>
+                                <p>Kedua bentuk ini dapat Anda unduh dalam format ZIP. Ekstrak terlebih dahulu berkas tersebut sebelum membukanya.</p>
+                            </div>
+                        </details>
+                        <details class="accordion">
+                            <summary class="accordion-button">Dari mana data ini berasal?</summary>
+                            <div class="accordion-body">
+                                <p>Transport for Bandung mengumpulkan data rute dari berbagai sumber terbuka. Sumber-sumber tersebut meliputi panduan-panduan di internet, pengalaman masyarakat yang diunggah ke media sosial, regulasi dari pemerintah, pengetahuan lokal tim Transport for Bandung, anggota grup Telegram FDTB, dan survei langsung ke lapangan. Metode pengumpulan dan validasi data yang dilakukan untuk tiap rute tidak selalu sama.</p>
+                                <p>Data rute dikompilasi di <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap</a>, sebuah basis data peta terbuka yang dapat dilengkapi oleh siapa saja. Transport for Bandung menggunakan media ini supaya data rute dapat dimanfaatkan lebih luas.</p>
+                                <p>Data rute dari OpenStreetMap diproses menjadi format SHP dan KML untuk keperluan visualisasi dan kajian komunitas. Selain melalui situs web ini, data rute juga dapat diakses dan diunduh langsung di OpenStreetMap.</p>
+                            </div>
+                        </details>
+                        <details class="accordion">
+                            <summary class="accordion-button">Apa keterbatasan data ini?</summary>
+                            <div class="accordion-body">
+                                <ul>
+                                    <li>Data yang ada di situs web ini bukan sepenuhnya berasal dari data resmi pemerintah atau operator.</li>
+                                    <li>Jalur di lapangan dapat berbeda karena perubahan rute, rekayasa lalu lintas, atau kebiasaan pengemudi.</li>
+                                    <li>Rute yang tercantum belum tentu masih beroperasi.</li>
+                                    <li>Titik pemberhentian untuk beberapa layanan mungkin tidak lengkap.</li>
+                                    <li>Jadwal, tarif, dan waktu tempuh tidak disertakan.</li>
+                                    <li>Beberapa bagian rute mungkin tidak beraturan karena terdampak suntingan kontributor lain di OpenStreetMap.</li>
+                                </ul>
+                                <p>Periksa kembali data ini sebelum digunakan. Transport for Bandung menyarankan adanya sumber pendukung lain atau survei langsung di lapangan untuk keperluan penelitian atau perencanaan.</p>
+                            </div>
+                        </details>
+                        <details class="accordion">
+                            <summary class="accordion-button">Menemukan kesalahan pada data?</summary>
+                            <div class="accordion-body">
+                                <p>Kirim nama rute, lokasi, dan penjelasan singkat ke <a
+                                        href="mailto:transportforbandung@gmail.com">transportforbandung@gmail.com</a> atau kirim pesan di grup Telegram FDTB.
+                                    Anda juga dapat memperbaikinya langsung di OpenStreetMap. Perbaikan tersebut akan
+                                    masuk ke data ini pada pembaruan berikutnya.</p>
+                            </div>
+                        </details>
+                    </div>
                     <div class="mini-hero-btn-flex">
                         <button type="button" class="button" onclick="openDownloadForm('tfb-route-shp.zip')">Unduh
                             SHP</button>
@@ -201,7 +256,7 @@
                             <label for="name" class="visually-hidden">Nama</label>
                             <input type="text" id="name" placeholder="Nama" required>
                             <label for="email" class="visually-hidden">Email</label>
-                            <input type="email" id="email" placeholder="Email" required>
+                            <input type="email" id="email" placeholder="Email" autocomplete="email" pattern="[^@\s]+@[^@\s]+\.[A-Za-z]{2,}" title="Masukkan alamat email lengkap, contoh: nama@gmail.com" required>
                             <label for="institution" class="visually-hidden">Instansi/Organisasi</label>
                             <input type="text" id="institution" placeholder="Instansi/Organisasi" required>
                             <label for="purpose" class="visually-hidden">Tujuan penggunaan data</label>

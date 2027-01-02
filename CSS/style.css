@@ -1573,6 +1573,31 @@ span.guide-preview-link:hover {
     font-weight: 600;
 }
 
+/* Expandable notes about the data (accordion styles are in tfb.css) */
+.data-info {
+    display: grid;
+    gap: 0.5rem;
+    margin: 1rem 0 1.5rem;
+}
+
+.data-info .accordion-button {
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.data-info .accordion-body :is(p, li) {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.data-info .accordion-body > :first-child {
+    margin-top: 0;
+}
+
+.data-info .accordion-body > :last-child {
+    margin-bottom: 0;
+}
+
 .data-card .button {
     border: 0;
 }
@@ -2200,6 +2225,12 @@ span.guide-preview-link:hover {
 #downloadModal .download-form-submit:hover {
   transform: translateY(-1px);
   box-shadow: 0 10px 24px rgba(0, 166, 79, 0.24);
+}
+
+#downloadModal .download-form-submit:disabled {
+  opacity: 0.6;
+  cursor: wait;
+  transform: none;
 }
 
 #downloadModal .download-form-cancel {

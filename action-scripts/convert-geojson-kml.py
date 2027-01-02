@@ -1,6 +1,7 @@
 import json
 import os
 import simplekml
+from remove_stale import remove_stale
 
 def sanitize_filename(name):
     return "".join([c if c.isalnum() or c in (' ', '-', '_') else '_' for c in name]).strip()
@@ -86,6 +87,12 @@ def main():
 
             safe_name = f"{sanitize_filename(route_name)}.kml"
             kml.save(os.path.join(output_dir, safe_name))
+
+    current_names = {
+        sanitize_filename(route['name'])
+        for category in routes_data['categories'] for route in category['routes']
+    }
+    remove_stale(output_dir, current_names, {'.kml'})
 
 if __name__ == '__main__':
     main()

@@ -2,6 +2,10 @@ import json
 import os
 import geopandas as gpd
 from shapely.geometry import shape
+from remove_stale import remove_stale
+
+# One file with the stops of every route: a shapefile cannot mix lines and points
+STOPS_NAME = 'Titik Pemberhentian'
 
 def sanitize_filename(name):
     return "".join([c if c.isalnum() or c in (' ', '-', '–') else '-' for c in name]).strip()
@@ -34,6 +38,8 @@ def main():
     with open(routes_json_path, 'r') as f:
         routes_data = json.load(f)
 
+    stops = {}
+
     for category in routes_data['categories']:
         for route in category['routes']:
             relation_id = route['relationId']
@@ -57,6 +63,18 @@ def main():
 
                         for feature in features:
                             geom = feature['geometry']
+                            if geom['type'] == 'Point':
+                                # Keyed, so a stop is listed once per route
+                                stop = feature['properties']
+                                stops[(relation_id, stop['id'])] = {
+                                    'osm_id': stop['id'],
+                                    'stop_name': stop.get('name'),
+                                    'route_name': route_name,
+                                    'category': category['name'],
+                                    'source': 'Transport for Bandung',
+                                    'geometry': shape(geom)
+                                }
+                                continue
                             if geom['type'] not in ['LineString', 'MultiLineString']:
                                 continue
 
@@ -83,6 +101,18 @@ def main():
 
                 print(f"Saved: {shapefile_path}")
                 print(f"Style: {qml_path}")
+
+    if stops:
+        stops_path = os.path.join(output_dir, f"{STOPS_NAME}.shp")
+        gpd.GeoDataFrame(list(stops.values()), crs='EPSG:4326').to_file(stops_path, encoding='utf-8')
+        print(f"Saved: {stops_path} ({len(stops)} stops)")
+
+    current_names = {
+        sanitize_filename(route['name'].replace(":", " -"))
+        for category in routes_data['categories'] for route in category['routes']
+    }
+    remove_stale(output_dir, current_names | {STOPS_NAME},
+                 {'.shp', '.shx', '.dbf', '.prj', '.cpg', '.qml'})
 
 if __name__ == '__main__':
     main()

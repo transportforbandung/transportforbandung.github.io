@@ -399,6 +399,8 @@ function closeDownloadForm() {
 document.getElementById('downloadForm')?.addEventListener('submit', async function (e) {
   e.preventDefault();
   const status = document.getElementById('formStatus');
+  const submitButton = e.target.querySelector('.download-form-submit');
+  submitButton.disabled = true; // Prevents double submissions
   status.textContent = 'Memproses...';
 
   const payload = {
@@ -410,12 +412,14 @@ document.getElementById('downloadForm')?.addEventListener('submit', async functi
   };
 
   try {
-    await fetch('https://script.google.com/macros/s/AKfycbytr3bn9kWCOg9DE-_xfMxVOi2cS8m0iKNGcNDAAGiFQHFQtyBMBR1NoYAMpcrZhmI6/exec', {
+    const response = await fetch('https://script.google.com/macros/s/AKfycbytr3bn9kWCOg9DE-_xfMxVOi2cS8m0iKNGcNDAAGiFQHFQtyBMBR1NoYAMpcrZhmI6/exec', {
       method: 'POST',
-      mode: 'no-cors',
+      // text/plain avoids a CORS preflight, which Apps Script does not support
       headers: { 'Content-Type': 'text/plain' },
       body: JSON.stringify(payload)
     });
+    const result = await response.json();
+    if (result.status !== 'success') throw new Error(result.message);
 
     const link = document.createElement('a');
     link.href = '/route-data/' + payload.fileRequested;
@@ -430,6 +434,8 @@ document.getElementById('downloadForm')?.addEventListener('submit', async functi
   } catch (err) {
     status.textContent = 'Gagal mengirim formulir. Coba lagi.';
     console.error(err);
+  } finally {
+    submitButton.disabled = false;
   }
 });
 

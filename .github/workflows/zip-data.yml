@@ -23,11 +23,13 @@ jobs:
       - name: Create ZIP of SHP files
         run: |
           cd route-data/shp-named-ungrouped
+          rm -f ../tfb-route-shp.zip  # zip -r would keep entries of deleted files
           zip -r ../tfb-route-shp.zip .
 
       - name: Create ZIP of KML files
         run: |
           cd route-data/kml-named
+          rm -f ../tfb-route-kml.zip
           zip -r ../tfb-route-kml.zip .
 
       - name: Commit ZIPs back to repo
